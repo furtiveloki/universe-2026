@@ -1,0 +1,135 @@
+Building with AI agents: keynote (28 Oct 2026)
+Speakers: Mario Rodriguez, Evan
+
+[00:17] About some of those announcements at the keynote. 7,200 bytes per second on Git. Who's excited about that? That's the next level. That's 180x better than anything out there in the system today. It's incredible. I actually want to start today by taking you back a bit to one of Umandu's very first.
+[00:43] I want you to imagine this. Your cold is dark and you've been eating raw meat your whole life.
+[00:52] Somebody walks over with a couple of sticks and says, watch this. So there's a friction, it's a bit of a spark and boom, fire. We had the fire for the first time. There was more and seen and then it just got a whole impact. I mean if you're from Texas in the room, that was the star for Bobby King, right? So, but the real power right isn't just knowing how to do it.
+[01:19] It's shaping it, it's sharing it so others can learn, so they can improve it, so they can pass it on.
+[01:29] We did this, humanity did this with the wheel, the printing press, and eventually with computing.
+[01:37] 1948, Jersey pay me wants a program stored in memory. Not long after, transistors began to make computers smaller and smaller. We create operating systems, programming languages, and open power so we can share and create these networks. Now open source licenses end up then removing these barriers and get layers collaborated in parallel.
+[02:06] The other pigments of human progress have always been collaboration and community. And that's the part of this work that I don't want us to lose. I don't want you to think going forward that we're going to lose that. Like that is what makes us special. That you could learn from someone you ever met, build on their work, and give something back.
+[02:32] So to every developer in this room, to every developer out there, those words of GitHub are you. And you are GitHub.
+[02:42] You're what we exist. So as I reflect, and I know you'll be hearing people talk about replacing you and about building these freaking software factories, what I say to that, F that.
+[03:02] Beautiful part yeah.
+[03:04] is another problem simply lying.
+[03:10] The ones that create and us humanity will continue to push forward. From that very first contribution, I don't know when it happened for you, but from that very first contribution to what projects others depending on, with the team building together, that is an interconnected community. That interconnected community is in human. And we power it. We're lowering the floor. And I've been talking about this a lot more.
+[03:35] the flow so more people can commit. We want to create one million builders out there.
+[03:41] But we also want to raise the ceiling as more and more people come and create with us and share with us. We want them to become professionals. And they're going to go in and actually increase their craft.
+[03:54] When we solve cancer, we have team of developers that work on software to make that happen.
+[04:01] racing the city. The tools themselves will keep changing, so let's be honest about that. They're not honest. And we know that. And they're shaping faster than ever before. If you think about it, we launched Tomato in 2021. And that was a beautiful beginning, right? That was the beginning of us actually working with AI. You first thought about accepting a few lines of stuff.
+[04:27] Because remember it was both steps and you tap, tap, tap.
+[04:31] Then we were given a negative task. Your delegation ended up being two calls. You would set the two calls and then we set the data.
+[04:40] What do you mean? You're setting a bowl, you're steering towards an outcome. You need the routine work so you can focus on creating, you can focus on building. So like a jazz player who's found their rooms listening and improvising and taking that music somewhere near with a bandwidth person holding them, that's what we want building to feel. That's what I want to be here.
+[05:05] He makes the cuisine order and then T heals himself.
+[05:09] For me, human set directions, ages closer. Human set directions, ages cluster. And that has to scale local holes. There's a lot of things that happen that it's one escape local holes. We need to skate local holes. Because that's how we'll measure the system, right? Completed software work. JMA is the keynote. Depleted software work. So a flashy demo isn't going to be enough. We need complete software work. The unit of value is in tokens or lines of code.
+[05:39] is these outcomes. And to make that possible, we're bringing six parts together. Surfaces where humans and agents collaborate. A runtime. An agent network. Quality and security to uphold that engineering norm. We need to uphold that engineering norm. A learning machine that carries it forward with intelligence and enterprise trust where organizations can scale.
+[06:05] And now we manage engagement called if there are a lot of them.
+[06:09] Together these forms are agent native engineering system. Together they make up the platform that powers your creativity that keeps you in flow. Now the new loops start to tell you better. You saw this in the keynote was from you, a code change, a signal from production.
+[06:26] The system has carried through planning, building, verifying and observing from intent to completeness of working.
+[06:36] That's the new game of love. That's the intelligence at the middle, always being proactive with you. And this is the future with all of ours.
+[06:52] Yeah.
+[06:56] So this is the new Voic compiler app. If you haven't downloaded, please do so. And I am right now in an experimental feature. So when you go into experiments, you're gonna be able to enable this. And this is dashboards. So what I can do right now in it, I can set up a set of widgets, think about it like X context and things like that. And I have my compiler app. All the issues are coming in. I have my pull requests that are being opened. This is live data. That's what you saw one actually pop up. And this is a real actual check fading at that moment. And then I could also see some of the things that we have recently merged as well.
+[07:32] So this is one of those VRs. I can go full screen on it, try to see what that VR is about, the changes recommended. This is Evan, you're going to see him later. He's going to do an SLAN demo for us. And we just go through the files. You can see how fast we could actually go through all of the changes in here. We're all. And then I have something for you later, not today, that we could actually do last one. So here's the new GIF app. The other thing that I actually really like about this, and I'm going to talk
+[08:00] back into it is that you're going to be able to see trending repos. So right from right here, I want to be able to see that the right now the girl is actually at the top and then you see some trending tests as well and the amazing projects that this community has. So from right here you start then interacting with them and then remixing with them as well. So that's number one. The other thing that we saw today in the keynote was projects. Not gonna go too much through them at the moment, but I do want to come to you one thing.
+[08:33] overall. So I actually built the entirety of this keynote with a project and then I have another one that is kind of like my personal agent. I have some of the stuff that is skills and then I have the application that will show you across the main repository for coffee as well on the left. Now one of the things is that we could go over here and now the only provider can actually generate images for you. So if I had asked him for a joke and
+[08:59] I created this show which is I asked if the fix works like it is, it was the look so well, they deleted the test and now see how that's been green and saying perfect, give me, I know these models are incredible and they brought, give me three over images.
+[09:20] Just do that real quick. It's not came for a second. Share that out the internet.
+[09:27] And it's going to come back to us. Now, as it's actually thinking, let's hope that everything is working there when it's fun. What I want to do is kind of talk a little bit about how to communicate. So, this is a project, it's called Anatomy. So, you probably saw it trending on X at one moment. You see right here, this GitHub logo, right? So, almost all of the projects out there and the skills are on Word, they're on GitHub. So, where is Ryan created this, shared with everyone? And then when we get something like this, so we would go and remix. Actually, doing that as well. So, if I go back and listen to the
+[10:01] Right now, and there are my three images right there generated. Um
+[10:08] I was going back and forth with the model. Not gonna walk you through all of these tests, but what I do want to show you is the finished project really quick. So let's just see it. And the one that you saw before, the logo was not give up. So what I ended up doing is when it puts up, I put up with give up. And
+[10:28] Now you put something up, and now it's a social coding fact. This thing is so amazing that you can even tag on it, you say, Hello, GitHub.
+[10:37] Uh
+[10:40] So I got something from the community, I ended up doing mixing it.
+[10:47] I've found it more.
+[10:49] great because it allows me just to do this with mockups and as at the end I want to actually do that, I want to explain something to people and be able to do it with the community as well. And here it is, this is Duke's stock, he actually shared that with all of us in the Amazon.
+[11:08] I ended up downloading that skill and if we could go back to the app and we go back to the overview.
+[11:15] There's gonna be one where we created a herdline canvas for us to explain it. So again, this is just me getting the skills from the community and then remixing it. This is the session that Indev created. And here is one of the ones that we did. So here's a full double heartline of this inko canvas, which is today indicated as well. So what this allows me not to do, if I want to create a presentation for a customer, if I want to
+[11:41] something then with my team quickly get what is in the community remix. But why stop there, right? So Pele, how many people have already downloaded a Pele and included in the application?
+[11:55] So what it allows you to do is get merged diagrams and actually get an SVG on it, but it allows you to also astound them, which is incredible.
+[12:04] want to actually share this and here's as part of Obsidian. We're ready I'm gonna have some more in the Gibb as well so that will be shipping here shortly. And then the interesting thing with this and this is what I love about the community right? Kevin ended up getting these diagrams and he drew one himself and then styled it. He gave it more again murmuring just by itself. It's not that
+[12:30] lesson to look at.
+[12:32] Something like this, and you could create a normal diagram. Believe it or not, this is a flow chart, and then you could slide it over.
+[12:40] And that's the power of it. So let me show you that example up here as well. So if I go to New York.
+[12:53] Here is one of them. Let's go full screen on it so you can see it. And that's my color diagram. I couldn't split it and then start it. But I took it one further. Just by itself is not so. I took what Kevin did, created a script, created a little application. And now let's see it in action. It's a slide demo, okay? This is a custom canvas that we just did just before. It never got a second, but now...
+[13:18] And people created.
+[13:22] So this, in my opinion, is the power of community. And this is why we exist. It's to allow you to get things out there that are shared the open source and then remix it and do more with it. I don't know if they did it in real life, I don't see any specific economic.
+[13:40] So then the other thing that I wanted to show you was fusion, just very quick. And then fusion fusion is not a model. I don't want you to think about it as a model. It's two items together. It's I don't know um
+[13:53] It's model routing, it's a way for us to actually write in the right place, and then it's model orchestration at the wrong time.
+[14:00] What we show you is that we can achieve the best quality and the best price with that. Here's a normal example. So I have a nine-year-old and I wanted to teach you a little bit more about the solar system overall. So here's Astra. And Astra created this for us. I could go really quickly in it so you can see what it has. It has all of the planets. I could click on each one of them. And then for Astra to create this, it took
+[14:27] 1254 AI credits. So one AI credits is um uh is one cent. So it costs me about 1.2. So what was I getting a little bit more involved uh which I really appreciate as well. But here's I'm gonna just explore my own. So now I have a little bit of um some of um 3D but it's the same functionality right I could go in and I learn
+[14:55] So I didn't want to spend that much time. And if we go back into it, like what you're gonna see is that it took 1.8. So 1.8k. And here's fusion. Same thing, one prompt. Look, I didn't like it. I want to create my double solar system. We're going to release me engaging. That's all I said. Here it is. Pretty engaging. I could go on a space mission as well. Wow, she actually should enjoy. I could go into each one of the planets and learn everything.
+[15:22] learn a little bit more about them too. Guess how much it actually took.
+[15:29] Credits. So 1.8, 1.2, 1.4 for 400 credits. This is what it's all about, right? Giving the ability for you to do these things at scale. So that's a little bit of no worrying the floor. And what I want to do is I want to bring Evan back to show you what Racing Design looks like.
+[15:57] Hey everybody, thanks for having me.
+[16:03] AI forward engineers, and not people using the most tokens, but the people who were.
+[16:12] Most impact with the smallest number of tokens. We're putting those tokens to use in the right place. I get questions a lot about: hey, what's your workflow? What skills do you use? And so I had all these engineers get together with me. We took all of our sessions, hundreds of gigabytes of session data, and we used agents to analyze them and extract out skills and workflows and common patterns so that we can share them with you and show you how we work.
+[16:44] So there is all of this work that nobody wants to do. And agents in a way end up creating more of it.
+[16:55] Things like splitting up cross grades, more code review.
+[17:00] Keeping CI fast.
+[17:04] Yeah.
+[17:07] Uh you might do this one time.
+[17:14] More unit tests, more AD tests, and you end up with a ground that looks like this. You wait long on that.
+[17:24] We want to rebel things.
+[17:27] I don't know, countless times over the last year, and it never stops.
+[17:36] So, Copilot with the Human Steering, I want to tell you two stories. Two stories that we pulled out of all of this session later from this group's benchmarks.
+[17:49] Is at a different point in time on this journey. I have lots of friends in industry, at startups, at big companies inside GitHub.
+[18:00] and everyone is facing this problem.
+[18:04] Inside the repo exponentially, and see how it doesn't automatically repo. Everybody I know is spending significant amounts of time on this problem.
+[18:16] Two of our repos in the app were on time. We had forty-five minutes to an hour to get a PR grade, and we had a twenty percent flame grade. This was a huge hindrance for productivity, and it was not fun.
+[18:31] The answer was not the scroll more runners of the problem. We had only a three second queue time for drops.
+[18:40] And so this is what Lubber does. It helps you establish feedback loops.
+[18:46] You decide what's your outcome, what's your metric, how do we instrument it, what's the noise floor, the key bar. This is how you set up a loop on a problem that has a feedback system built into it that agents are really, really good at...
+[19:06] needs to get done every week, sometimes every day. And lever walks you through how to set this up. You don't have to know every single step of creating a feedback. It's really difficult.
+[19:24] So for the CI problem, we put Lubber work and 20 agents were running at peak. We call this an experimentation R. Maybe you've heard of a term called multi-arm bands. That's what Lubber did here. It chose 20 experiments, it ran them in parallel.
+[19:43] When one succeeded, it moved it into a stack of the others.
+[19:49] When one failed, it got rid of it, it added a new experiment to the queue.
+[19:55] So some of the things we kept, some of the things we dropped, this was actually inspired by a tweet that I saw, number four, Deck Drive. Clint Reckons on Twitter was out there helping somebody with Windows R and 624 builds. I saw this tweet and I realized, oh my gosh, like that builds slow on our system as well. Ran this job, that one didn't work out.
+[20:22] And we dropped it because our builds were slightly different and had some similar applications. But we found dozens of improvements, 10 PRs in the app and 10 PRs in the runtime, that did succeed. And it's because we didn't stop at checking that one improvement, kept generating ideas to go and test.
+[20:42] So in one and a half minutes of letting these agents grow,
+[20:47] They had to, by the way, run CI, wait for an hour, work through those flakes. I didn't have to sit there and look for retro. My agents did it for me. CI climbed roughly half time to brew.
+[21:02] And we got to choose what was below the log on me. The Agens didn't just merge these VRs. We have one full engineer, Cornelius, who landed all the VRs in the run month. He knows the most about our CI system. He was able to make the decisions. And he said, the agents map checked out.
+[21:22] But so what happens when we get a slogan, right?
+[21:29] Or youngest ended up having to go through and split the crates. And this was a million R that ended up in the data that resulted in line.
+[21:36] We have the 600,000 alliance in one criteria.
+[21:41] And we try to do that. That's what we wanted to do, right?
+[21:44] And so Cornelius is a heavier uh terminal user, I'm a heavier app user, and he used Goal in the compiled CLI, Ebre, to run a schedule that checked the work, and another shepherd that kept all of the PRs great.
+[22:05] Days later, at 19 out of the 20 PRs that Cornelius generated were merged, it set up CI by 28%.
+[22:16] And you know, this is not the point. We're spending all this time. I'm spending a photo time. Cornelius is spending a photo time, right? But who actually did the typing in this sentence, right? Cornelius sent 38 messages only over the course of those five minutes. The rest of it, scheduled for firing, the instructions, the agent keeping itself moving, working towards its goal.
+[22:43] And I I I always love this. Sometimes we I write a lot of internal discussion posts and blogs about how I use AI. And I always love to share the receipts of exactly what I send my agents. So you know, Corioli has notices, he's checking in, says, hey, Portugal's like pushing me anyway. And I'm sure everyone's experienced this. The agents don't quite understand.
+[23:05] Which bit about this complete that you not understand?
+[23:11] And then Cornelius stops, he introspects, he tries to understand this failure.
+[23:18] So he set the goal, steered when they drifted, he shipped these vaccine PRs, he introspected as he found these issues, these missteps from the agent, and he corrected them.
+[23:33] One command but a verb for job for setting up loops that run autonomously for experimentation bandits where you can run arms of experiments refactoring, review, shepherding PRs to green, helping you work, helping you organize.
+[23:54] The great thing about Lover Body.
+[23:56] is that it lets you choose the ontology scale.
+[24:01] So for my CI change, I chose L2, right? The PRs get open, but Cornelius, the expert us, we choose when you merge. For my CI projects, L4. I let the agents merge into my personal private repos, and I can configure this repo by repo and my button out the end file.
+[24:27] The great thing about this is that Lemmer lets you not just do this on your own machine. It's great that Cornelius had a DNA in the cloud where he was running his agents unattended, but those need focus updates, right? Lemmer also lets you automate this in the cloud using Copilot Cloud Automations. So I want to show you what that looks like real quickly.
+[24:51] I might then start by talking and say, hey, let's analyze CI timing green, you know, send dozens of messages, I'm steering this work by hand. But instead, I can run lever barns and say, let's optimize runtime and app CI timing green.
+[25:13] Do you know why that you
+[25:14] Yeah.
+[25:17] And so we'll see it's gonna load the skill, it's gonna check my autonomy that I've configured in these repos.
+[25:26] There we go, it's reading the dials in the workspace stage from my learner.yaml file.
+[25:34] It picked up that I'm in an L2 when I'm in these two repos. So it knows how to stay on the rails, what the agent etiquette is for this kind of work with this group of people.
+[25:48] Yeah.
+[25:50] And so I'm going to stop it. And I'm going to say, Lumber bomb eight.
+[25:56] Move this.
+[26:01] This is going to use the GitHub MCP server to go configure Copilot cloud operations that will run this job, open PRs for me, and let me merge them every day, every week, whenever I decide to configure.
+[26:24] At the after party, if any of you want to check in and see in an hour or so what the automation is running in the cloud came up with in terms of CI optimizations, come find me and we'll take it over.
+[26:42] So that's the most exciting thing. We work with these engineers. You heard the stories about how they're using these workflows, not so that they can spend tons of hands-on time on splitting restrictions, on CI optimizations. They're using AI to automate that work so they don't have to check in on it, so they can go and do creative work. Go do the things that they
+[27:11] So, really encourage you all to go in, check it out, give it a try, file some issues.
+[27:21] QR code there for anybody in the audience who wants to go and pull it up.
+[27:28] second
+[27:37] So what do I like to do with the time that I replay?
+[27:42] Yeah.
+[27:46] Basically making the agents better at specific tasks. Finding the areas where the agents failed. Filling the evals and making them better at random. Not everybody loves to do it.
+[28:00] I love building new products. I love experimentation. I find easier work to be incredibly creative and fulfilling.
+[28:09] These are the things that I replaying my time with lever and with vacants.
+[28:15] Get away from pop AI, get away from the work that I don't want to do, and free up my time for the things that I must.
+[28:29] Agents of the boring stuff. Keep the fun stuff for yourself. Mari, back to you.
+[28:42] We're gonna continue to print a little better, kind of take it in different ways. Why not think about just an experiment that we want to open source and share with the community as well? So I'll show you the lower demo creation and building a couple of folders, while Ellen showed you how you can get time back to actually continue the process. Now, here are some of the new features that you could try today. I just want to make sure that you sit in there. So if you shut them for a second, we show projects. I then show you the current max that that was also it. We have the team and that. And then animations.
+[29:14] Lab whatever is doing is through the advocations of authors through the EDIN at Denver Group.
+[29:19] So take that idea and something that is in your mind. I want you to kind of take something into your mind, that idea, and give it a knowledge shot. Try something new.
+[29:31] Go in and dust up a little repo and make sure that you share it. Because that becomes then a starting point where someone else can take it and say, I can do something with that. Let us skip local hosts, who be ashamed of it, who shit. In fact, you know, I'd love to hear more about it.
+[29:49] Saying we're gonna be in the speaking city right after this Tommy talk. Now I want to close with this image. And this comes from Nandy Adelton. She works in Vimok Next. And for me, I love this visual because it really reflects today and it also leaves us going to imagine tomorrow. Just thinking about what is possible. But there's this fortune to collaborate with agents as well. But in tomorrow, I will go ahead and
+[30:15] of actually taking
+[30:22] The best way to realize them is to the same things I've got here today: creativity, collaboration, and community. Have a great university.

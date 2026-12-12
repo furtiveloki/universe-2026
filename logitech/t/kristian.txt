@@ -1,0 +1,130 @@
+Interview with Kristian Serrano, GitHub Universe 2026
+
+[00:00] Hi Kristian. Nice to see you. Good to see you. Nice to see you. Why? In person in the flesh. In person in the flesh.
+[00:05] Um so um I said that I would come and interrogate you and ask you did ask a bunch of questions. I'm ready. Um so uh let's let's start at the beginning. So tell us a little bit about about yourself. Uh what is it you do? Uh where are you from? What um yeah yeah so I live in Atlanta, Georgia. Um I'm a web developer and designer.
+[00:25] Uh I've done everything from
+[00:27] Yeah.
+[00:29] user interface design, usability testing, user interviewing to front end development with
+[00:36] Basically, yeah, top to bottom web design and development, you know. So, yeah. I think we're kind of of an age where we've both kind of done all of that stuff and we're we're yeah, that's kind of the interesting thing,'cause like back in the day it was like you know, when web first came about, you did do all of it. And and then now there's much more sort of separation of concerns. Yeah. And so I've I feel fortunate that I still have that skill set, you know, where I can
+[01:01] I can do, you know, when I'm when I'm developing, I'm thinking about also the user experience. Yeah, and I think, yeah, that's that's a lot of the conversation that I have with people at work as well. It's like, right, okay, so you're thinking about that thing, but what about the other stuff that's down here? Or you're thinking about that stuff down here, but how does that translate to what people are doing? Right, right, exactly. Yeah. Yeah. So it's similar sort of backgrounds and that's quite interesting. Oh, yeah. Tell us about your journey to the MX Collective. How did you...
+[01:27] How did you come to be in the MX collective? Because you and I are founders. Yeah, yeah. So, and I think you started in the developer community probably well before I did, I think, as well.
+[01:38] Um so
+[01:40] I'll kind of start with how I got into the MX devices. And that was during the pandemic. You know, everybody's working from home, having to equip their home offices and so on. My wife had, I think she had the MX keys at the time. And I was like, oh, you know, I kind of want to get a new keyboard. So I got that. And I was like, oh, this is really nice. And I saw the MX Master 3 and I got that. And then, long story short, over time, I just kind of started gathering different devices. At one point, I was doing like
+[02:07] You know, online game streaming with like tabletop RPGs. And I'm like, oh, I need to get a webcam. So I got a StreamCam. And then I got Litra lights and all these kinds of things. And then
+[02:17] Yeah, and then where I really got hooked was when the MX Creative Console came out and it was available for pre-order. So I pre-ordered. I was really excited about that. And then I got my hands on it when it finally shipped. And I was really impressed with it. You know, I was like, okay, this is this is cool. And I had, you know, messed around with like Stream Decks and things like that in the past. But what really got me was one, the fact that they have an SDK, but two,
+[02:42] Um
+[02:43] Sort of the ecosystem. I was already invested in the Logitech ecosystem, and I really liked this idea of having these devices that there was a single application that they interacted with, and so on.
+[02:56] I will say probably the person that actually hooked me into the sort of online Logitech community was Joe Santucci. Because I was posting on Reddit about, here's some features I would like to see for the MX Creative Console. And he's like, this is great, sent it over to the team, blah, blah, blah. And so he and I kind of had a little bit of a rapport there. And then I stumbled across the fact that there was this Options+ server that existed. And I was like,
+[03:21] How come nobody's talked about this? I hopped in there, and he was in there, others were in there.
+[03:27] And uh and so you know even uh someone was like, this server's been dead and you know you're you've been you sort of like
+[03:35] brought it back to life kind of a thing and um which you know I was like I'm just having a conversation.
+[03:40] Um and it was uh shortly after that that then we found out that the MX collective was being started. Right. And so and then that's you know we were able to to just get in the owner yeah that had popped my head into the developer server on occasion, but it felt at that time it was very um
+[03:57] Loupedeck sort of centered, like the conversations. And so I was like, I don't know, like, I didn't see anybody really talking about the SDK.
+[04:04] So I didn't really get into it just yet.
+[04:07] And so probably about last it's probably about a year ago, I finally decided to
+[04:12] Let me try the SDK. Yeah.
+[04:14] Uh and I you know, I didn't know C sharp. I still
+[04:17] I kind of know it a little bit, but I'm like, I've got GitHub Copilot. And I know development, so I can at least steer it. And make sure it's doing the right thing. Right, exactly, exactly. And yeah, so I started with, and again, coming back to the ecosystem thing.
+[04:33] Um
+[04:34] I was like, I want to be able to control my lights from this device. So I created a Litra plugin and iterated on it. And then the other thing, the other problem I was trying to solve was I have the Z407 speakers and they have a wireless controller.
+[04:48] Right. And the problem with that controller is one, if you lose it or if it dies,
+[04:52] You're done for. You're done for, right. And the other thing is that when you do go to use it, sometimes it takes a while for it to connect. Right. So you're like trying to adjust the volume.
+[05:02] And you can't, because it's still trying to connect. So I'm like, if this were a plug-in, I could just do it straight from the dial pad. And so I built that. And then that started giving me the idea of like, well, what if we could do this for all devices, for Logitech devices? And then, you know, again, that ecosystem concept. And so I dabbled with that over time. And then I participated in the DevStudio Challenge that they had. And that was really cool.
+[05:28] Hoping that they'll do that again next year. So, yeah. And then. Yeah, I think there's a few people in the community that are after that. Yeah, another version of that. Yeah. Yeah, I think it was really cool to see a lot of the stuff that came out of that. And I will say,
+[05:42] Finalist for the keypad side, that
+[05:44] That project was amazing. It was AccessRing and it was super cool. I thought, even when it was just a submission, I was like,
+[05:51] That's a really cool concept. I definitely rooting for it. Yeah. And then, yeah, probably around.
+[05:58] I guess
+[05:59] Maybe January that I became moderator on the MX Collective. And so that's been really great, Felix.
+[06:08] Fantastic. They're so great to work with. And of course I've got to meet them at Build and again. Getting to hear. Yeah, I got to meet you. And yeah, and I you know the the community itself is is fantastic. I I love I love being a part of it. So yeah. So you you said you'd you sort of gathered this collection of L L Logitech devices.
+[06:29] Um yeah, probably an unhealthy amount. And you're not allowed to say the MX keys or or the MX Master 4.
+[06:39] Is it because th those are the brand new ones that are just out. So of all of the the Logitech devices, what what's the your favourite of all of those things?
+[06:51] Oh my favorite. Uh not MX Master 4, not the MX keypad. Um
+[06:59] You know, I I really like.
+[07:03] I like my Litra lights. I actually use one of them as a dusk light. And using it with the keypad, this is kind of cheating because it goes back to the keypad. Using it with the keypad is really cool because I can just like make adjustments right there.
+[07:20] I like my Keys-to-Go. And I also recently got the MX Mobifold, and that little combination is a great travel set. And so I think that's one of my new favorites. But as far as like,
+[07:31] Feature rich, actually the MX Brio is pretty cool. With that show mode, you just flip it down and it'll actually invert the image so it looks like you're in front of whatever it is that you're using. So the other people see it as if they're sitting in your seat, which is kind of cool. And then of course it has all the AI driven adjustments and things like that for illumination. In fact, that's
+[07:56] My next idea is having that control Litra lights. Okay, sensing. So when it senses presence and the lights and shades, then actually it goes, okay. Yeah, it needs a little bit more. It needs a little bit more light. It needs to be a little bit more yellow. Yeah, you know. Okay, sounds interesting. Yeah, we'll see if it. I tried it early on and it just went into an infinite loop and spun up my CPU and I'm like, yeah, we're going to.
+[08:23] Pause this one for now. So I gotta work out what we're gonna do. Yeah. Work out what I'm gonna do. Maybe have it do like three tweaks and then stop, you know, or something like that. So we'll see how it goes. Yeah, this with some of the plugins I've been
+[08:38] buildings uh the the the OBS stuff and uh yeah yeah.
+[08:42] A lot of it's event driven. So some of it is API polling and some of it is just waiting for stuff to come to it. Yeah. Like listeners and whatnot. Yeah, and sometimes it it it'll just go, I'm listening and I'm not doing anything else. Yeah. And it'll just sit there and the CPU just goes up and up and up and the whole device just stops and there's like.
+[09:04] What have I done this time? Right, yeah. Yeah, and sometimes I'm sitting there trying to figure out: is this my plugin or is this another plugin that I have installed that's causing issues? Yeah. And usually it's mine.
+[09:15] I mean, so um
+[09:19] Some of my next questions were going to be about the plugins that you've built and why you built them. But it sounds like you've you've built plugins based on
+[09:28] problems or things that you'd like to improve in your workflow or in your environment.
+[09:34] Is it always those kinds of things that sort of uh that's usually because for me that's where I draw inspiration from on projects whether it's work related or um or in this case you know hobby projects like the plugins and whatnot. Um
+[09:46] Because I'll encounter something that I'm struggling with.
+[09:49] God, I really wish.
+[09:51] This was like this, and I'm like, why don't I just make that? You know? And then I will say that.
+[09:56] you know, being in the age of AI now and having these tools has enabled me to do a lot of these things. I don't know if like
+[10:02] Before using GitHub Copilot, I would have been able to do a plugin because I just wouldn't have had the time to sit down and really invest in learning and all that kind of stuff. Now I can.
+[10:11] One learned from it, but then while still
+[10:14] taking what I know about best practices and making sure that it's following those things, you know.
+[10:18] dry approaches to code.
+[10:20] Yeah.
+[10:22] Yeah, and just just making sure there's the there's no redundancies, or you know, it's using shared code, it's using constants, you know, where appropriate, that kind of stuff. Yeah, uh and then
+[10:33] That's the that's how I started building plugins properly was uh was actually
+[10:39] Uh I tried to write the code uh and I'm too old and too slow.
+[10:43] And my brain and trying to learn a new language. I understand it.
+[10:50] But getting the nuances of a new language just just takes me too long. I'm also impatient. Like, yeah. I just wanna get it. Build a thing. Get it out there. Get something working. And I think and equally for work, I needed to
+[11:04] Better understand these tools so that when we're talking to junior developers and even some of our senior developers about
+[11:12] what's doing things the right way.
+[11:15] Yeah, and reminding them not just to jump in with both feet. Right. Right. Uh which was the mistake I made um and just complete car crash, but right, right. Um
+[11:25] Yeah, making sure you're applying all those sort of software engineering standards. Yeah, yeah. They're all applicable, right? It's just really you're just changing the syntax, you know, as far as what you're working with and maybe some models and things like that. Yeah.
+[11:39] Sure, um
+[11:41] Yeah, I
+[11:43] Building plugins using uh using AI is just
+[11:46] It's given me a bit of a new lease of life in the old dogs. That's exciting, right? It's really cool, yeah. Yeah, so a lot of those plugins were very much inspired by problems that I had that I wanted to solve that I knew other people probably had as well. You know, things I've even seen other people requesting, like, oh, you know, why can't I control my Litra lights from the keypad? I saw that like once or twice on.
+[12:09] subreddit and
+[12:11] And so I was like, well, this is obviously a need. And the downloads from the marketplace show that it is. And the same thing with the Z407 controller. People who lost their controllers or they died or whatever, now they have a way that they can still have a physical device to control it. Gain a new release of life to something. Exactly. Very cool. So apart from your own plugins. Yeah. Are there any other plugins that you use that's a favorite that you? Yeah, XKCD plugin is a good thing. Yeah. It is a favorite. I'd love it. I thought it was a lot of fun. As far as other plugins,
+[12:44] You know, a lot of the official ones, of course. The new Claude Code one is really good as well.
+[12:50] Uh
+[12:51] And I'm looking forward to seeing kind of what they do with that next.
+[12:57] extensively. I have I probably have too many plugins installed honestly.
+[13:01] Um the VS Code one is really cool, uh especially because it has the extension that will feed uh commands from VS Code.
+[13:08] To actions on the plugin. And then I actually was talking to Matt about this.
+[13:15] Uh I created another extension.
+[13:17] That will take commands that are registered from other extensions, and it'll actually automatically create the commands in the Logi command manager to then send over to the plugin. But the idea was that in the Logi command manager, you kind of have to manually do one at a time. This does it in a batch. And so I can say I can select all the actions I want to bring in, or commands rather, and then it'll.
+[13:41] Batch, bring them into the command manager, which then sends it to the plugin. Okay. Sounds pretty interesting.
+[13:49] Because a lot of what I do is with Claude Code and it just reloads the the plugin for me and um
+[14:00] And because it's all event driven rather than action driven, I I don't really get into that side of things. So that's that's quite a quite an interesting yeah and actually it came up because the reason why
+[14:10] Problem solving for myself. I have the Claude extension, the Claude Code extension in VS Code, and I didn't want to have to manually bring in each individual command that it shipped with.
+[14:21] And so I created this thing to be able to just batch import all the commands. All the commands that you created. Yeah. So now I can just press a button on the keypad.
+[14:30] Do a thing with Claude Code, so it's pretty cool. Okay. So we're here at GitHub Universe. Yeah. And
+[14:37] Getting to meet new people or people that we've spoken to or just seen the heads of because we've been on Zoom calls, which is really cool. But what sessions have you been to? There have been anything that's been particularly stand out for you? Yeah, there was one earlier on a new tool from GitHub called
+[14:58] Um oh my gosh, what is it called?
+[15:02] quite a few yeah it's uh but it's it's a single um
+[15:07] lever.
+[15:08] That's what it was. Thank you. Yeah. And um
+[15:11] That one was really cool because that actually comes with several different, it's a single command, but it comes with several different verbs for doing all these things with, basically, with multiple agents at once. And sort of, there's like an automate command, there's a refactor command, there's all these just.
+[15:27] Just makes it really easy, and it's open source, which is cool. So they made it open source. So I'm really excited to try that out and see how that I can pull that into my workflow. And I started thinking, even just
+[15:39] With regards to plugin development, how can I start automating some of these things with tests and stuff like that? Yeah. And make sure that as I'm building.
+[15:47] It's behind the scenes following up with, you know, like checking the code, doing the review, creating the pull requests or whatever it is. Yeah, and there's a bit that I always do every once in a while is like, I've written a load of stuff.
+[15:59] Look at my code and tell me where I need to refactor. Yeah, yes. But actually, with something like Lever, you can actually automate that. Right. And it'll.
+[16:08] You can just set tell it to um
+[16:11] It'll just go on a trigger. So it'll look at when this execute this. Yeah, so.
+[16:20] I'll do a load of stuff and push a new feature into um
+[16:23] uh into GitHub. Yeah and then
+[16:26] Maybe at that point it can run run there um
+[16:29] the refactor, what what what what have you done? Uh what how can we make this better? How can we improve the reuse and all that kind of stuff? So yeah, that was quite interesting. I think
+[16:44] I think um with it being open source.
+[16:47] Sort of.
+[16:48] Uh tallies with some of the stuff that my boss has been looking at.
+[16:51] Uh so I sent him the link. Uh yeah, very cool. Uh so hopefully we we'll have uh we we actually live in the GitLab um ecosystem rather than GitHub. Uh so with it being open source, maybe we can still use it. Yeah, yeah, I and I don't know if it's dependent on I have to check that. I I don't remember if it was actually dependent on
+[17:09] GitHub Copilot per se.
+[17:11] It might be.
+[17:12] Yeah, but yeah, it might be or if it was just a set of skills, I can't remember.
+[17:16] No, I need to. I was in that session, so I'll need to have a look back and see what was said. But if it's skills, then you should be able to use it anyway. Right, exactly. Exactly. Yeah. So, we'll see. So, to close out this, and it's been a great chat, I've really enjoyed it. Yeah. But you're kind of a force to be reckoned with in
+[17:43] In Discord, because you're everywhere. You're answering all the questions, you're involved in all the conversations. But how do you actually find the time to do work?
+[17:53] Uh answer all the questions and build plugins. Yeah, uh I have a superpower called ADHD. No, well, kidding aside, um
+[18:02] A lot of times, uh especially now, a lot of the work I'm doing at at work is interacting with an agent. So there's a lot of times where I tell it to do a thing and then I'm just kinda waiting for it to respond.
+[18:13] You know, notification pops up, so-and-so posted a message on Discord, and I'll just like go see what it is. Like, oh yeah, da da da da da.
+[18:19] Um I also probably spend way more time at night, like
+[18:24] Very late hours working on these pet projects and, of course, being in Discord there as well and during that time.
+[18:30] Um
+[18:32] But yeah, I mean I'm at my desk all day, so it's like it's just there. Yeah, and it's just kind of in the background, and so if something pops in, I'm like,
+[18:39] Yeah.
+[18:43] I'm probably lucky in the fact that um
+[18:46] I have to switch to um a device that doesn't allow me to have Discord on. Otherwise I think I'll probably be distracted all the time. So my thing is uh when I'm at work and even when I'm at home I have my personal computer. I act I remote into my personal computer where I can just kind of well and my my phone has uh has Discord on it, but usually my my computer at home, that's where I'll see the notification time.
+[19:09] Yeah, and so I'm just like, oh, I'm trying to have a little look at that. Right, yeah. Yeah, yeah.
+[19:13] Kristian, thank you very much. It's been an absolute pleasure. Yeah, likewise. Yeah.

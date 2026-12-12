@@ -1,0 +1,354 @@
+Agentic workflows and automating toil (28 Oct 2026)
+Speakers: Peli (GitHub Next), Tim Mason (Marks & Spencer), Paul Snider (Provation)
+
+[00:07] Please welcome.
+[00:09] Yeah.
+[00:21] Let me tell you a story.
+[00:23] The power broken laptop forced me to change a wear program.
+[00:28] and become an agentic engineer.
+[00:34] In December of 2009, I'm traveling in Malapaza.
+[00:39] And I'll let's put my phone. Fortunately, GitHub have just released a feature where you could assign an issue to Copilot.
+[00:50] And Copilot would create a pull request running everything in the cloud.
+[00:55] This was a shattering moment for me.
+[00:59] How far could I go with this?
+[01:01] Am I really able to create a justifone?
+[01:07] So I got started.
+[01:09] I created the first issue and I assigned it to Profile and I was 25 over here.
+[01:17] But it takes five minutes. It takes ten minutes. So
+[01:21] I start task number two, why not?
+[01:25] and chance number three, enchants number four.
+[01:29] By that time, task number one is back, and it's my turn.
+[01:35] Like, profile did something, gave me some code, I can look at it, I can steer, I can respond, I can merge.
+[01:44] Or I could say, you derail, I'm going to close this.
+[01:49] And I can do that with task three and task four and maybe skip the one more.
+[01:56] I'm producing more code faster than ever.
+[02:01] I have a factory in my closet.
+[02:06] Fast forward a year and a half.
+[02:09] Here we are on stage. The Agentic Workflows Requisition is a software factory.
+[02:16] It's a software factory that builds itself and maintains itself. More than half of the pull requests in the repository are started by agentic workflows running agents in Actions.
+[02:31] It's a factory that runs on high-paced, short-lived, bite-sized full requests. That's the way we like to do it.
+[02:41] Most interestingly, it's a factory where 700 issues
+[02:46] were given to us by our users. Our users told us what they needed to build their own factory.
+[02:55] Now how do you can go?
+[02:57] or from a summer night on the phone.
+[03:01] To a repository that churns thousands of PRs per month.
+[03:10] It started
+[03:12] with a change of mindset.
+[03:15] It started.
+[03:17] We're changing the way we were thinking about our role in the software lifecycle.
+[03:23] We were not really helpful turning intent to code.
+[03:29] We have agents for that.
+[03:32] Our role was to create, to engineer the processes that would give us safety and trust, that the agent would build the features we wanted.
+[03:45] It was a complete shift in how we decided to build software, our role of change.
+[03:50] This is how you start your journey to build factors.
+[03:56] The first thing today in a data workflow is a real journey where we started at zero and started building a factory and discovering what we needed with it.
+[04:07] Agentic Workflows is a framework to build human nature processes.
+[04:12] You interact with human and agent to create your software.
+[04:17] It is a language, it is marked down, where you can declare your intent, but also your guardrails and your security measures.
+[04:26] We have a compiler that turns this money to Git of Actions so that they can run at scale in the GitHub cloud or self-hosted in your enterprise.
+[04:38] Inside of these actions
+[04:40] We have a sandboxing that gives you guarantees zero secrets.
+[04:46] Egress, filtering on ingress, what the agent can read. Gating.
+[04:52] reviewing and applying the rights
+[04:57] without letting the agent right to the road.
+[05:00] We provide
+[05:01] the safety that you need to create innovation.
+[05:06] because innovation leads to transformation.
+[05:11] Let's take a look at the famous process, the pull request.
+[05:15] In our repo, the pull request works like this today. We start with a very traditional Agentic pull request flow. We assign an agent, we go through Lu, iterate a few times. When we decide that it is ready for review, we have a number of Agentic workflow reviewers that kick in. They will look at testing, maintenance, documentation, various aspects we care about. Once these reviewers are done, we have a finisher, Sous chef.
+[05:42] who looks at all the feedback and applies it and turns that into code. When Sous chef is done, it is my turn, developer, to come in and make the decision to continue the loop, to merge or to give up.
+[06:03] This is an example.
+[06:05] of a human process.
+[06:07] that we incinerated with the use of agents, automated agents.
+[06:17] I'll never exactly.
+[06:21] In fact.
+[06:23] The factory mindset is to think that if every pull request in your product requires a forensic human intervention where you drop everything and work for a few hours on it, it really means you don't trust your process.
+[06:42] Factory mindset tells you that you have to go and review this process and improve them to accelerate your factory.
+[06:52] Another example is technical depth.
+[06:56] They prompted every code base, we call it Slop Tip.
+[07:00] The way we tackle technical debt is to create a new process, which we call daily improvers.
+[07:07] Every day, agents wake up and look for a particular piece of slot. Let's say duplicate codes.
+[07:16] Identify the picket code.
+[07:18] fixes it, maybe remove it, add some test. Creates a small, delightful pull request.
+[07:25] or developer to go in and merge.
+[07:30] This is a new type of process, a human-aged process that is enabled by agent, but lets us do software differently.
+[07:37] This is a factory that maintains itself.
+[07:41] optimizes itself, but debugs itself.
+[07:48] Along the way of building our factory and building agentic workflows, we discovered thousands of hacks.
+[07:55] And we've distillated all these fibers into a skill.
+[08:00] that you can use today.
+[08:02] to start your own factory from a product.
+[08:09] Now scaling up for cheese, we heard from enterprise that they have big problems.
+[08:14] Thousands, tens of thousands of repositories. We are now building central Agentic ops.
+[08:22] Also according CAO and for short cat.
+[08:27] The goal is to run centralized things.
+[08:31] Us thousands of the repositories to go and eat the maintenance for it.
+[08:38] We want to give back the creative, the feature creation time to developers by optimizing
+[08:46] Getting great up the toy.
+[08:52] Give them a tension workflows.
+[08:55] is a framework to build human agent processes.
+[08:59] Processes are the backbone of your factories. The factory, mindset, is to look at everything through the length of a process.
+[09:09] You want to build
+[09:10] processes that work for your team.
+[09:14] because no company does software the same way.
+[09:20] To that end, let me introduce you to Tim Mason.
+[09:24] Principal Engineer, I'm Marks & Spencer.
+[09:28] Who built a software factory using Agentic Workflows? Tim?
+[09:47] Across a large organisation.
+[09:52] That was the challenge I was thinking about back in March this year. Let me explain why.
+[10:00] I started looking at the amount of toil our software engineers were up spending each day. They're updating vulnerabilities, they're updating documentation, they're responding to policy changes at new technical standards. Now there's two problems with toil. One is although it's important work that has to be done, it's not necessarily delivering any business value.
+[10:27] The second problem is engineers don't like toil. I certainly don't. So can we use AI to solve this problem? It was around that time that I became aware of agentic workflows. So we built some workflows to address the toil.
+[10:47] When you start creating a agentic workflows, you quickly realize they're very powerful could do far more. So we created some more workflows. We created a book hunter, a security audit, a unit test engineer and a DDD test engineer. And then, as a proof of concept, we deployed these workflows into one of our larger code bases.
+[11:12] What we signed.
+[11:14] was in one day.
+[11:16] 123 issues were discovered.
+[11:19] Seventy-seven of them were solved the same day.
+[11:23] and our test coverage rose to over ninety per cent.
+[11:26] No
+[11:27] This is incredible.
+[11:29] This is amazing.
+[11:31] But this is also one repository.
+[11:35] Now he's going to do this.
+[11:37] in another five thousand.
+[11:40] Scaling is the hard part. In all software engineering, you always have the problem of scale.
+[11:46] Adopting AI is no different.
+[11:49] I need consistency.
+[11:52] Agentic workflows healthier because
+[11:55] It's not like I'm building a prompt library or even skills points where they can influence the outcome.
+[12:01] Agentic workflows have no engineering and they run with the same point each time.
+[12:06] I was thinking about the cost and the return on investment as well, because IOI isn't free anymore.
+[12:12] And finance, quite rightly will ask, how much is this going to cost and what's my return on investment?
+[12:18] Agentic workflows, because they're action-based outcomes, it's really easy to calculate the return on investment.
+[12:27] Think about government drift.
+[12:30] We don't want.
+[12:32] Thousands of the same copy of the workflow across our organisation, which are out of date and spail. We want all sorts of
+[12:42] We have to think about safety, audits and security.
+[12:47] I'm sure we've all spent a lot of time speaking to security and infosec, trying to explain why we want to bring in a new way of working technologies.
+[12:57] that Agentic Works are one of the safest ways to run AI within an organisation.
+[13:04] The final points are mainly the most important.
+[13:07] Is it adoption friction?
+[13:09] It doesn't matter what you build. It doesn't matter how great it is.
+[13:15] If it's difficult to adopt,
+[13:17] Nobody is going to use it.
+[13:21] So this led to a vision.
+[13:25] I decided as an engineer I was going to build an application to solve these problems.
+[13:30] So we built
+[13:31] the agentity control plane.
+[13:35] It's a curated catalogue of approved workflows where any software en software engineer
+[13:41] can connect to their GitHub repository, choose their workflow and click deploy one button.
+[13:47] All requests is generated.
+[13:50] which covers all of those challenges I was just discussing.
+[13:55] There's a lot going on behind that clip.
+[13:58] We also track the version updates.
+[14:02] We also.
+[14:03] groups the open telemetry that's emitted by a gentle earth frog.
+[14:08] the controller plane.
+[14:10] Decenters.
+[14:11] to have visibility across the organisation. So if some of our workflows should start to fail, we can see that and we can launch other agents to go and investigate.
+[14:23] And that will lead to agents that
+[14:26] Improve other agents their self healing.
+[14:31] We also built per repo configuration.
+[14:34] Because we've got so many repositories and so many different tech stacks.
+[14:39] It's not only insane for everyone.
+[14:41] So our regulatory workflows
+[14:44] are configurable and you can change their behavior for your repository.
+[14:48] We've taken away the tool of personal access tokens as well.
+[14:52] So
+[14:54] I don't want engineers to have to create personal access tokens when they're using a J2s.
+[14:59] What we've done is we've built a token exchange endpoints within the control plate.
+[15:04] So as the workflow is running,
+[15:06] It can request a token which is returned, scoped to their repository.
+[15:12] Give them drifts that permissions they need on demand.
+[15:17] We also have a PR review link. We've had a penny talking about this PR review link, this is ours.
+[15:23] So few differences.
+[15:25] So our starts when the pull request comes out of the draft and goes for ready for review.
+[15:32] The reviewers
+[15:33] Will go and review the code with different lenses. They're looking at the tests, the code quality, the security, and they will generate comments.
+[15:42] The PR Sous chef.
+[15:44] or pick up those comments and it will orchestrate the finisher.
+[15:48] The sinister
+[15:49] We'll commit code, respond in first comments, and the loop starts again.
+[15:55] It's not the first time you've heard sushi today.
+[15:58] Because many of the workflows we've got are inspired by the work that Pelly and the Gittel team have done. And when I say inspired, what I mean is copied.
+[16:07] So when you start building out your factory, go and take a look at the Agentic Workflow repository. Go and take a look at the Agentix repository and see what you can take.
+[16:18] This loop continues until the reviewers agree this pull request is of a high enough quality that it cannot be merged to production.
+[16:28] When that comes, a special Bible is added, ready for human review.
+[16:33] This has changed the way we work because
+[16:36] We feel now we are handing over our pull requests.
+[16:40] through the workflows, to the agents, and we can walk away.
+[16:44] We can go and work on other tasks until that label is applied.
+[16:49] There's a special mention here for the CI Doctor.
+[16:53] This means
+[16:54] Another word flow which is triggered whenever one of our CI pipelines fails.
+[16:59] The reason we did this, again, is due to our scale and the different technologies.
+[17:05] When I started off.
+[17:06] I was trying to
+[17:08] build and run tests within our workflows to brave for their work.
+[17:13] This was too difficult.
+[17:15] We have test containers, we have private main repositories.
+[17:20] So I decided not to build code and not to run tests in my workflows.
+[17:25] Instead, I rely on the existing CIPs in the repositories to fail when there's a problem.
+[17:32] The CI Doctor is launched.
+[17:34] Also locked.
+[17:35] It investigates the problem and it leaves a diagnosis again as a comment similar to the reviewers.
+[17:42] And the finisher, when that runs, will prioritise the doctor's diagnosis over any other work and get us back to grieving.
+[17:50] This is a key decision.
+[17:52] but how we scaled and it solved many of our problems.
+[17:56] No.
+[17:58] Who would like to know of the control plane?
+[18:01] It's time for the live demo.
+[18:11] What you will see shortly on my laptop.
+[18:14] is this.
+[18:16] It was just like, you know.
+[18:19] They seize the control of life.
+[18:21] Now earlier the vision I was telling you about was that anyone can do this in less than thirty seconds, so you get to hold me to account.
+[18:29] I'm gonna connect to Pad demo repository. Some pre-flight checks have run to make sure agentic workflows can run here, and if that wasn't the case, it wouldn't give me guidance on how to fix that.
+[18:40] I can scroll the catalogue of our approved workflows.
+[18:44] I can choose a workflow, but you'd probably choose multiple. And then here's the one button, deployed.
+[18:50] What's happening now?
+[18:52] is a pull request is created.
+[18:55] The workflow, the supporting files, the shared files, mission, the OTEL injection, the token broker injection points, all that is taken care of for me.
+[19:09] Seven.
+[19:11] Where are we?
+[19:16] This is
+[19:18] Current situation well asked about ten days ago.
+[19:21] We've onboarded over two hundred repositories with agentic workflows.
+[19:26] Over 1,000 deployments via the control plane.
+[19:30] We've raised nearly four thousand issues and over two thousand have been addressed.
+[19:36] We also
+[19:39] Pull requests opened.
+[19:41] Over 2,000 are from the agentic workflows themselves.
+[19:45] And in that review loop, the thousand and eighty seven comments with over seven hundred five critical ones which were blocking comments were added and then fixed and addressed.
+[19:57] Now what do I see in the future? So we know where we are now, but where will we be going?
+[20:03] What I've been talking about is in the code space.
+[20:06] And what you can see now is the uh the software verbal lifecycle. It starts with product, architects, delivery, code, then onto your operations and DevOps.
+[20:18] I'm looking at issues that are going to work first in all of this life cycle.
+[20:22] with MCP, with MCP scripts.
+[20:25] Can I use agentic workflows?
+[20:27] automate the work to end.
+[20:31] I wanna leave you with one message.
+[20:33] And that is stop Victory apothes.
+[20:36] Build a factory and fix the organisation.
+[20:40] Spelled with an S.
+[20:42] the correct way for spell organization.
+[20:46] I'm going to hand over to Paul Snyder, he's the Chief Technology Officer of Provation.
+[20:51] He's going to be talking about how he built his factory in a regulated regulated environment.
+[20:57] Thank you.
+[21:26] Yeah.
+[21:31] I'll get to my own slot out.
+[21:43] All this is pulling up. Back in February, Autonomous AI started showing us the art of the possible. We were seeing workflows go from
+[21:56] Prompt an answer to all this news about AI doing this work overnight.
+[22:04] And our team started to ask,
+[22:06] How can we take advantage of this opportunity? If you remember back in the beginning part of the year,
+[22:12] The enterprise bar was missing. We needed something secure, trusted, and governed.
+[22:18] GitHub and agentic workflows gave us the opportunity to build on tools, identity, and controls that we already trusted and we were already familiar with.
+[22:29] In healthcare IT nearly two decades. The thing is, I'm a dad first, engineer second.
+[22:36] In fact, all three of my kids were born in systems built by me and my teams. And nothing becomes more serious, more quickly than you're holding your child or sitting at the bedside with your kiddo in a children's hospital. They're surrounded by technology responsibility.
+[22:51] What we do in healthcare, it's extremely important, highly regulated.
+[22:55] And ultimately, everything comes down to trust.
+[22:58] We've talked a lot about speed and efficiency, but none of that matters.
+[23:03] If we don't have trust and quality, it determines what we can ship.
+[23:08] As we think it out.
+[23:09] Speed, efficiency, productivity. We've also seen a lot of different areas of technology where the web gave us mass distribution, but created bottlenecks with scalability.
+[23:21] We've seen mobile give us reach and all these capabilities in our pocket that created bottlenecks with the amount of platforms that we have to manage.
+[23:28] AI is making code offering faster, but we're talking about all these challenges we have with pull requests or challenges downstream in our QA organizations or go to market functions. If AI is only making coding faster, we're just moving the constraint again.
+[23:47] This is where we like to have a
+[23:49] Saying in probation that everyone likes to cook.
+[23:52] No one likes doing the dishes. Let's let AI do the dishes. Let's automate around the engineers and keep judgment.
+[24:01] creativity, collaboration with our people.
+[24:07] And as we think about toil,
+[24:10] We think about process and responsibility.
+[24:13] We have to think holistically of our entire solution delivery lifecycle.
+[24:17] Both
+[24:17] Upstream in our requirements, and downstream in our QA and support organization.
+[24:23] We have to understand task by task, function by function, what are the controls, evidence, documentation that's required as we move work through the process.
+[24:33] If we don't understand this, we're going to create the same bottlenecks that we've created in the past.
+[24:40] And this becomes extremely important.
+[24:42] for a company like Provation where we support 3,300 hospital systems, 50,000 healthcare professionals.
+[24:50] And ultimately, 75% of the GI hospitals in the United States
+[24:55] Reconciliative global scale.
+[24:57] But in order to compete at that scale against some of the largest companies on the globe?
+[25:02] We require our team to work at the top of their license.
+[25:06] We have to multiply.
+[25:08] RAM.
+[25:10] And for us, that meant built in an aging factor.
+[25:16] We didn't start from scratch.
+[25:18] We already have agent harness that have our approved skills, MCPs, agents, organizational context.
+[25:26] The challenge was it lived alongside our developers.
+[25:30] to get work done, you still haven't pushed that through a developer process with a human.
+[25:35] GitHub agentic workflows and get up action.
+[25:38] gave us the opportunity to lift that same heart itself.
+[25:42] The same harness, same controls, but now using automation to create the agent factor.
+[25:48] So we're lifting what already works.
+[25:50] without creating another parallel AI stack.
+[25:55] This is what it looks like in totality.
+[25:57] Say they can err manually, or it can happen autonomously through some of the same things you heard Pelley and Tim talk about, the bug hunter workflow. We can identify test optimizations, security optimizations. We can take meeting transcripts.
+[26:10] can fill that system.
+[26:12] SRE agent, if we're done with an investigation, could also produce optimizations.
+[26:17] Ultimately that will hit our SDLC automation loop, where they have agent collaboration over triage, requirements, design, planning, and QA.
+[26:26] That work will then hand off to computer code.
+[26:29] Publish the pull request, and ultimately, this is the third time we're seeing an automated PR loop where we'll do our code, security, test, and review.
+[26:40] This is gonna go kinda quick.
+[26:41] But this is an example of a GitHub issue and autonomous SDLC running step by step. The first thing that happens with any GitHub, any issue is a triage. We have to do the investigation. Agents are going to pick that up, document it.
+[26:56] It's going to hand that context off for the next agent to do the product process and ultimately document our requirements.
+[27:03] Next you're going to see the design agent take on architecture.
+[27:06] Once the architecture decisions are documented, we'll have to do our planning and implementation.
+[27:11] And ultimately all of that will be handed off to our test process and identify the test cases.
+[27:16] And then the last is the handoff to the human to say this STLC looks good, evidence is good is good.
+[27:22] Let's move this on through the process. We've taken that prioritized ticket and moved it through all of this SLC before we developed a single line of code.
+[27:33] As we move forward, I'm going to show you next what the GitHub pull request loop looks like.
+[27:41] Yeah.
+[27:42] And here you're gonna see GitHub's gonna pick up the issue and then it's gonna create the portal. But the first thing it's gonna do is go look at all of the context from the ticket that it's working on. That way when it's in this review and fixed loop, it can pick up that context and make appropriate decisions. Here it's doing the review, it's making the comment across 21 different changes, and ultimately you're gonna see it runs in this fixed loop. It's gonna run this until it's completely clean.
+[28:10] But anything that it found, it's then going to fix, do re-verification, and it's going to continue this loop again until everything's cleaned up.
+[28:18] And then ultimately, this is going to pass off to that CI doctor that Tim talked about.
+[28:23] And now we have the final human review date. So we've taken a ticket from prioritization through our SDLC, through coding, and through review into Taliban.
+[28:33] with evidence collected along the way.
+[28:37] This grew very quickly.
+[28:39] We ended up with 71 agents, 32 trigger workflows, and six entry points.
+[28:44] all converging on one governed process.
+[28:47] Which of
+[28:48] a developer assistant experience with a developer harness and we're able to
+[28:52] Turn that into an operating capability. That operating capability gave us an opportunity to build software.
+[28:58] We were taking meeting transcripts and turning it into POCs, fulfilling the promise we had overnight, when overnight work happened.
+[29:11] Want it?
+[29:13] Who can remember back to Jude?
+[29:16] Industry
+[29:17] See this.
+[29:19] We went from seek-based licensing to usage-based billing.
+[29:22] And a question chase from
+[29:25] Can we build it to what's the cost and what's the
+[29:29] We couldn't succinctly answer that question.
+[29:32] Sense of colour.
+[29:33] Turn it off.
+[29:38] Good news what goes after all.
+[29:40] GitHub Agentic Workflow supports open telemetry. It gives you the opportunity to understand workflow by workflow, agent by agent, task by task, where you have the opportunity to optimize model selection.
+[29:53] Context size, workflow frequency, should I use a deterministic function? And ultimately, operate the factory making go-no decisions.
+[30:03] Word soul by Word Soul.
+[30:06] reducing our AI pipeline cost by 90%.
+[30:10] But the bigger one was really just understanding the fact.
+[30:12] We can know cost.
+[30:14] quality, architectural feedback.
+[30:16] Similar to how you operate cloud.
+[30:21] And the bigger win and why we're all here, it's not about the number of pull requests, it's not about the number of code that pushed out, it's ultimately about customer value.
+[30:31] Our activities have we've released new global regions, new markets with new applications, new experiences, new AI modalities, and ultimately delivering two and a half times more customer volume.
+[30:44] allowing our customers to work at the top of their healthcare advice.
+[30:49] and by having our team do the same as well.
+[30:56] Really be with four takeaways from our team as we embarked on this journey in the factory mindset.
+[31:01] One start with trust.
+[31:03] Use the vendors, tools, capabilities.
+[31:06] They could use it.
+[31:08] Build on top of that as your foundation.
+[31:10] Automate your process. Understand your current SDLC.
+[31:14] What's that work? What's the bottlenecks? What's the constraints? Where's their opportunity to eliminate toil?
+[31:20] Second, lift your harness.
+[31:23] developer tools that you have today and automate them.
+[31:26] Last instrument of the sale, understand costs.
+[31:30] quality and value using open telemetry.
+[31:33] This allows you to turn toilet a process
+[31:35] processing the code.
+[31:37] and ultimately code into business value.
+[31:41] There's still one more thing I'm gonna leave you with.
+[31:43] On the way out.
+[31:45] You're gonna see a lot of cooking going on in that center. And just remember, let AI do the dishes.
+[31:51] Thank you very much.
+[31:52] No, we welcome the suit back for part of the

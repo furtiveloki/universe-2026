@@ -1,0 +1,137 @@
+Open source security and CodeQL (29 Oct 2026)
+Speakers: GitHub Security Lab
+
+[00:00] And I have a boss and I've been breaking your software for the last thirty years. So we talked about how the Turk CPU is open source. And well, I know it's including open source. Do you? We don't. Okay, thank you. That was it. Thank you for having me. No, seriously, we don't. You two. You the open source maintainerist, open source contributorist, open source developers. And our job last analyze.
+[00:27] just to make that work sustainable. Open source won't have. We all share the wheel when it breaks. But the maintainers will know it's quite big. The urgent reports, the broken releases, the endless nights and weekends of unplanned work, that's the maintainers experience. Let's start from that experience guys.
+[00:52] So this is a quote by Christian Grobmeier, one of the Log4j maintainers through the Log4Shell security event. That had a massive resource impact on downstream consumers, on folks that had to get their infrastructure patched. But there was also a massive burden on the maintainer behind, maintainers behind the project.
+[01:15] They got continuously got faced with concerns like
+[01:22] The reports I'm receiving about this real, what's real, what's not real. I fix these things the way I need to fix them without breaking everyone else's depending on me. And who's available to do the work while the entire world is pounding on my door to get this done quickly, right?
+[01:38] And that's a real burden on maintainers. What does that look like systemically if we break that down okay? Well, those questions connect to three imbalances. Imbalances because open source is bringing all of us a new track, but those three things are not so well distributed. Right? The burden of validating a report, creating a fix, testing a fix, creating a release, communicating to downstream consumers and to the community.
+[02:12] That falls or that's concentrated on a small team of maintainers, sometimes even a solo maintainer. To the expertise, security is perhaps the only domain where you have a constant and continuous adversarial innovation going on. What is deemed safe today can be unsafe tomorrow because there is someone out there whose whole job
+[02:37] is to find the case that you didn't think of.
+[02:42] Finally three, the project. Maintaining the project needs time and time needs support. And right now, consumers are using open source without paying the people who are maintaining it.
+[02:56] And so during seven years of working at the security lab with maintainers, listening to them, trying on things that worked or that didn't work, we came up with three principles. The first one is make it easy. Remove the burden, remove the work. Improve the default path for maintainers. The second principle is to make it delicious. We want to bring these securitized buttons.
+[03:23] Into the work and into the learning that people already do. And finally, for the budget, make it social. We want to leverage the open source community to fund time and to share expertise as possible. We will dive in those three principles, but before that, how is DRI impacting the current situation?
+[03:47] Yeah, so specifically the last two I would say primarily this year, we've seen a tremendous curve in the commoditization of security expertise. You could almost say that security comes in a box now, sort of, right? Almost. And there's always been traditional asymmetries between attackers and defenders.
+[04:09] The last couple decades that asymmetry existed in awareness, knowing what a certain vulnerability is shaped like, knowing about a certain pattern. You know, back in the early days,
+[04:25] didn't know that you were supposed to
+[04:29] Formatter to a certain function, you could get your software exploited. So it was mostly a knowledge asymmetry. You couldn't defend what you didn't know about. Now we're seeing a new asymmetry. While everyone's kind of getting access to this security expertise in a box, we're seeing an asymmetry in resource and access. Attackers are leveraging the abilities at
+[04:56] massive acceleration curve in terms of attacking things and leveraging those capabilities effectively, but not everyone has the resources to keep up with the increase in velocity of the security event stream as it's happening. But there's also an opportunity there. So maintainers, for the first time really, can start leveraging security of their teams without having to depend on a bunch of third parties.
+[05:21] in terms of resource time and funding.
+[05:26] So a very recent example, as recent as last week, was the PHP vulnerability that came out. It was a PHP shell, right? And the vulnerability pattern, there's a very interesting contrast in that specific vulnerability. Because in 2004, Stephanester released a vulnerability that was very, very similar. I want to say like 80% plus signal. It was a memory pressure trigger point that triggered an abort chain that would
+[05:54] The abuse was used out of three paths that gave packs, primitives that they needed to attack PHP in a way that fit reliable execution. It was just as exploitable, if not more exploitable, in 2004. I would argue easy, right? Because the only OS level hardening didn't exist yet. All the compiler improvements didn't exist at that point yet.
+[06:18] But there was only three exploits that people knew about, um only one paper that was published about it, and it didn't see any widespread exploitation, even though HP was already very popular
+[06:32] The same day.
+[06:35] everyone was able to point there.
+[06:38] or agents with
+[06:44] So we saw this exact same class of vulnerability being immediately exploited at scale through just the basic knowledge of the vulnerability.
+[06:54] But there's an opportunity for main maintainers to start leveraging those capabilities even before attacks. But that requires them to access the design.
+[07:03] Yeah.
+[07:04] Easy access, so that brings us to our first principle, which is to make it easy. And we are always following the same pattern in our research, which is fan.
+[07:18] Extract, codify and scale. So fine, we find the mobility, we prove its exportability. Extract. We identify the reusable pattern underneath and we can codify it by juncturing through tools like CodeQL or VR or any phones. Finally, scale. We ship this tool to every project on Twitter.
+[07:47] to find other instances and variants. And we have an example of that at RAN and tonight. In 2021, we discovered more than 90 vulnerabilities in GitHub Actions workflows. We extracted the patterns, including our very famous pull request pattern. Then we developed Global Sport for GitHub Actions workflows, and we codified those patterns into CodeQL queries.
+[08:16] And then the store characteristics ship and execute for free for every public repository on Ether. So that's an example of one team's research.
+[08:29] became a check for all your projects. So follow down those steps and extract 25 scale. We will uh use that again throughout the presentation. Will we stop us?
+[08:43] Yeah, so that idea of, again, making security expertise available in a box like isn't new to the LLM space, right? Um when we look at the static analysis paintings in CodeQL as our static analysis tool,
+[09:01] Hey, let's take knowledge about vulnerability patterns and code smells, if you will.
+[09:08] capture those in deterministic queries and push them out platform wide.
+[09:12] Make that knowledge available to maintainers that don't necessarily have the five years of their life to spend to go into the inner workings of whatever he allocated.
+[09:23] So
+[09:25] Pushing out expertise and making it available to everyone.
+[09:32] Through static analysis also connects very beautifully to the new LLM age, right? So we have these kind of non-dipped engines now that can find, you know.
+[09:45] good vulnerabilities, but not always the same vulnerabilities every time you run it. So there's a opportunity there to close the loop with CodeQL and similar tools where we say, hey, the folks that have the resources to spend on finding these new types of vulnerabilities, these patterns, these examples, extracting those patterns as static analysis queries, and then spreading them at scale at a lower cost to folks that don't necessarily have the resources to run the compute at that level.
+[10:13] So with CodeQL, we're able to shift vulnerability pattern detection at GitHub platform wide scale and loop that into the LLM technology that we're now
+[10:25] Speaking about static analysis and making it easy, I'm old enough to remember the time where a static analysis tool would create a PDF of analysis results for developers. And I remember this attendant telling me that the new version of the product, instead of creating a PDF, it would create tickets for developers directly. And in his words, my developers would love it.
+[10:53] Well, they hated it just as much. It was just another backlog. Right? So it didn't create the world. The world was already there. It was just making the world visible. But it was not a supported world. So with Code, we didn't create another backlog. We are shipping the analysis directly in the pull request, not in another backlog. And in addition,
+[11:20] Detection without remediation is just a backlog.
+[11:24] We calculate the push it a bit further, we should put the copilot autophys to suggest a related to the fix at the same place with the detection. And in our comparison study during the data, we found that the median time is almost three times faster when there was the Copilot autophyse suggestions.
+[11:46] We went from detection in another backlog to the same backlog but with supporter additional.
+[11:55] One disclaimer, make it easy doesn't mean that it decides for you. It means less work for you to reach a decision, but the decision stays yours.
+[12:08] Making hard decisions is a big part of security. Making decisions about how you should code, where you should code, and at what pace you should code, right? And writing secure code isn't the only thing. Securely delivering that code is as important.
+[12:25] And one thing we've seen in the past couple of years, or really honestly decades, of delivering code to folks is that every release path is also an attack path, right?
+[12:38] And specifically how that, you know, uh
+[12:42] maybe previously less capable attackers are now able to leverage.
+[12:49] See supply chain attacks surfacing at an increasing pace. And the big example of that last year and the many variants that happened around it was a Shai-Hulud attack on the npm ecosystem.
+[12:59] And that incident pressure is exposing gaps in our platform and other folks' platform. And the big thing to realize there for all that we're in this dependency chain just like everyone else, right? So when these events happen, they impact us just like they impact you.
+[13:21] We spend a lot of time kind of aggressively pushing an improved roadmap, which you've seen the details off of some of the other clocks that you reverse. But really,
+[13:31] What the pattern has been is that the incident trends towards where the gaps remain, right? So we harmed one part of the supply chain and the incidents started appearing in other parts of the supply chain. The LiteLLM attack from last week as well is a good example of that. So in March, they had an upstream dependency supply chain attack through, I think, the Trivy scanner that they depended on.
+[13:57] A really good job hardening their CI CD chain after that. They did all the right things, turned on all the right knobs.
+[14:05] And then this incident kind of surfaced in a different part of their interest rate, right? So we see this incident pressure, which is a tremendous incident pressure happening across the globe right now.
+[14:16] servicing these gaps. And our job as a platform is like, okay, how does that cycle fit together and what are the parts where we can interrupt the chains to make sure that software does get delivered securely to downstream consumers. And our work on actions, trusted publishing, staged publishing are a big part of that. And you'll see those patterns kind of proliferate throughout the way that GitHub delivers and secures the supply chain.
+[14:46] So because a lot of this has to do with turning on the right things and setting the right settings, and that's a hard thing, right? That a get a plug field, especially if you don't have a dedicated security presence, it can be hard for you to sit down and read the 12,000 pages of documentation to figure out what the secure defaults are, right? And really, they certainly secure defaults, right? So they push to A, turn things on security.
+[15:13] really fancy fall.
+[15:15] Which is an interesting battle sometimes because it turns out that when you give someone a foot gun for a couple of years, they get really fond of it, and then we try to take the foot gun away. They're like, no, it's my foot gun. Don't take it away. I depend on it.
+[15:28] So to make that a little bit easier, Security Lab has released
+[15:33] CLI secure plugin which is which will expand but right now it goes through your branch protection settings your five hundred million reporting settings your secret scanning setting scanning configuration
+[15:45] make sure that everything is at a a good base.
+[15:52] Let Pattern know.
+[15:55] That we talked about a little bit with CodeQL, kind of the static analysis world. We've also explored that in the LLM world. So, about, I want to say two years ago, we started the Taskflow Agent project. And our idea back then was: hey, we're seeing these emergent capabilities in the AI models, and it wasn't that good yet, but
+[16:20] There. And we're like, I think the models were going to continuously improve, and we're seeing that. Like, every couple of months, there's like new milestones and they open.
+[16:31] Expensive cyber models very quickly. And so we focus on: hey, how can we deliver the things that we know as a team about automating software in a way that's full reducible and isn't that tied to a specific harness? So we built a harness, which like everyone has their own harnessing, right? Because they're easy to build. But we focused ours on a very low-code templated prompt sequencing. The idea being is like, hey, we want you to be able to iterate.
+[17:00] That you use to look for certain vulnerabilities. And really, the prompts are where the value is. And the harness is whatever, right? That can hit or anything that can change, it can win your product.
+[17:11] So Taskflow Agent is a collection of kind of YAML formatted templated prompts with a hardness that features that that does a sequence and they can do the multi-model stuff and all that thing. But it's really our code auditing methodology captured in a prompt form. And you can go download that and use that right now.
+[17:32] We use it quite heavily. It's also what we use for our participation in things like an optics budget classwing. So right now in our treebudge queue, we have over 5,000 vulnerabilities.
+[17:43] And we're seeing the coordinated disclosure model change because of the pressure and the amount of volume of things that we're firing.
+[17:51] And we're we're I think we're moving towards a world where the bar is going to be set high and critical in terms of like meet the full ordinated disposal process. And we're going to go
+[18:02] Lower that bar.
+[18:03] Yeah.
+[18:05] And I think that stuff is going to start to have happening, has to start happening in the open more and more.
+[18:12] But if you want to you can go download this right now, it's all open source, you can you can book add it, it supports all the various frameworks, endpoints, uh token providers and all that thing. Um
+[18:23] We'll claim the next one.
+[18:27] But really the larger idea is, like we talked about, is that that third-party reliance on where you get security expertise and having third-party reporters, having to wait on third-party reporters to give you vulnerability knowledge and insights, that really needs to move to use the cliché left, right? So vulnerability discovery and vulnerability
+[18:53] Harder.
+[18:55] traditionally.
+[18:57] And those are getting less hard in terms of being able to automate those things and being able to do it if you're not a specific SME in an area. So our idea is to move that as much onto the platform and into the maintainer workflow. So why would you have to wait on a third party to run the very fancy audit for you when it didn't just happen while you're writing code where you work? So we want to make our security expertise available at a given platform scale, which is a friend that we started with the code development.
+[19:27] but we're going to expand into the LM language.
+[19:34] But if you are a third party delivering reports to maintainers, you should really make sure that those reports make a maintainer's decisions easier. They should arrive at
+[19:45] they should have.
+[19:47] good proof of concepts that immediately demonstrate the issue in a reproducible way. You should make yourself available to answer any questions that the maintainer might have about the issue. And really make yourself available for remediating fixes. Because especially right now, there's these massive queues and dialogues that are happening and sometimes collisions where maintainers are getting three or four of the same reports because everyone's using the same prompts against the same projects, right?
+[20:17] So in our approach to coordinated disclosure, because we are very maintainer-centric, the majority of our disclosure of our reports end up fixed and maintainers accept those reports. And that's really not a measure of the quality of our research, but it's more of a measure of the trust relationship that we've built with the maintainers that we've worked with. And we earn enough report by reporting we don't lose it easily, right? We mess up once, and that relationship will sour pretty quickly. So we try to make those reports a collaboration and not just a huge job.
+[20:49] But let's hear from Bernak and Ork from Virtual Ends what they have to say about working with GitHub Security.
+[20:58] Hi, I'm Bernard Galborough, maintaining our virtualenv. The title Virtual Environment Creation will download over 200 million times a month. This September virtualenv was part of the GitHub secure open source month. The program changed my angle security in two ways. First, finding what it would be. Before I used to wait for someone to report in, I remember the chance of the reports made me write down what Virtual
+[21:26] Yeah.
+[21:27] So one considerable is to make it delicious.
+[21:33] Debuckers do not choose tools, they choose experts. And we watched this happen already in the past when we were trying to improve good quality. Debokers were saying, Oh, I'm not expert, that's not my job. Or they were saying, I'm a fox, that's not my job. Well, and they were right, right? It was nothing.
+[21:58] because they were forced to follow other devotees processors with other devotees tools. And the DevOps movement changed that. Both testing and deployment became devoted job once they were able to write down as code in their own workspace, in their own profit. And security requires the same.
+[22:24] When we ask ourselves, okay, what is dangerous for developers? What do developers love? Right? Well, besides stickers and free t-shirts, they love coding. So security needs to be coded. And so put your guidance inside your IT. Put your security inside your request. And because now we are all coding AI assistants, put security guidance and check inside the compiler packet.
+[22:53] Security decisions should be next to the engineering decisions that they affect.
+[22:59] Not in a word of word, not in a word of growth. And the same applies for learning as how does it look like for learning?
+[23:07] Yeah, so even though three HP is commoditizing, uh maintainers still have to build that security muscle, right? And the best build muscle is through uh
+[23:20] Right? Spending time doing the thing that you need to work on.
+[23:27] But that can be daunting, just like going to the gym you don't always want to. So you have to make that fun experience. So to that end, we've built a secure code game, which is, I think, five or six seasons now. It goes through a bunch of real world security concepts, all the way from spotting vulnerabilities in your code manually to working with
+[23:49] And frameworks and how to implement those securely. And it's basically a fun set of maintainer-focused security challenges.
+[23:59] And as a builder right now, you can go play it.
+[24:05] Anything else? If you really think about it, at the event scale and intensity that's happening right now, saying hey main changers, go train up on security is really kind of still keeping the burden with me.
+[24:20] it does not replace structural support. And I think GitHub
+[24:26] set a very clear example in that space through Profit Lead Community Building.
+[24:33] been backed by like half.
+[24:36] Our security, our engineering, and our product teams a huge chunk out of the year.
+[24:42] maintainers because like almost everything else security is social isn't that right
+[24:48] Yes, and that brings us to our third principle, make it social.
+[24:56] So meet the GitHub Secure Open Source Fund. This is a program that combines direct funding, focused security work, and expert PNP support. Completely, each project received$10,000 in direct funding, a three-week security program delivered by experts from the Security Lab, from GitHub Security, and also some partners like the Open Source Security Foundation.
+[25:22] And uh we also security audits for their for their products.
+[25:29] And then the most important problem is not a summary. And after the program is a star, it's not a structural physical funding program. So take this as an example. Okay, let's have a look at the results.
+[25:43] The important thing is that it scales. You fund one, but you protect millions of customers.
+[25:50] And so more than two hundred projects went through this program, some of them are in the room, more than three hundred maintainers. But the important thing is that this scales to twenty billion of monthly downloads.
+[26:06] So the thousands of vulnerabilities that we have fixed for those projects are really tricking down to millions of consumers. Again, this is not pretending to solve the overflowing problem.
+[26:22] I just want to demonstrate that with funding one project it can scale to media or three.
+[26:29] The biggest takeaway from this program has been that the community
+[26:35] connects those anodes together.
+[26:40] So we opened with Christian Broheyer saying that nobody was fighting Pino. Now, we are seeing maintainers helping on each other. We are seeing maintainers helping their dependencies with funding or with time.
+[26:54] This is a quote from the Mermaid project. We not just weigh equipment for security, we were quit to lift the houseback with the same knowledge.
+[27:05] Um so let's hear from uh Dasmine uh from the chat.
+[27:13] Hey everyone, I'm team here. I'm Jason Musan. I'm a security engineer at Rapa Chev and I participated in ITF Secure Open Source Funding Session 5. For me one of the benefits of being part of this community is learning from other people's experiences and see how we can approach simple problems in different contexts.
+[27:39] Did we actually think of this anyway?
+[27:42] So we make use of the model and
+[27:45] using reusable research methods, by making safer defaults, and by helping them reach the code folks.
+[27:55] Security expertise, we try to put the security expertise in experiments that we can admit we use and we put learning through real engineering work.
+[28:07] For the budget we must build time, uh access to experts and the community of peers to work with the others if you also spot. Uh these are examples, right? They don't solve all the problem, but I think that they give you uh guidance for your own contributions, right? You should ask yourself, uh did I reduce unsupported work or did I just make it more visible?
+[28:39] Let's let's make a rather new picture for everyone in the room.
+[28:49] So what are practical next steps, right?
+[28:54] And I think there's the three main audiences that we're speaking to. For maintainers,
+[29:03] Sage security reports. You can set that in security MP. Folks are happy to take that guidance. And make sure that you set that more high.
+[29:13] Make sure that you don't get overwhelmed with low-quality reports. Inspect the baseline posture for your project, but also the infrastructure delivering your project. And make sure you automate your own project if you have the time and resources to do so. Don't just trust AI works blindly about your project.
+[29:30] For researchers, you want to reproduce impact as clearly as possible, share methods, and then help review the fix. And don't just hold your raw AI crap that comes out of your pipeline.
+[29:44] And for companies with money the room, which I know there is some, fund or contributing to work that you depend on. Don't just treat maintainer labor as something you provoke. So security is a cost of consuming open source. It's not a tax that maintainers owe you. Pick a dependency and do a useful thing for yourself.
+[30:09] With that, I want to say thank you from GitHub Security Lab to the maintainers, companies, and researchers in the room for the collaboration with you the last year has been amazing, and so for the last six years now. So thank you.
+[30:23] Thank you all. So you're going to have this video?

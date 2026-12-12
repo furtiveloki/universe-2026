@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Universe 2026 with Logitech and Kristian Serrano</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eef4f1,#111715);--card:light-dark(#ffffff,#1b2420);--ink:light-dark(#121816,#ecf4f0);--mute:light-dark(#4f5d57,#aebdb6);--mint:light-dark(#cdeee0,#21443a);--green:light-dark(#1f6b4f,#6fe0b4);--purple:light-dark(#5b3fd1,#a996ff);--line:light-dark(#d5e6de,#2c3a34)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Mona Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--purple)}
+.w{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+header{background:#121816;color:#ecf4f0}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,48px);align-items:center;padding-block:clamp(28px,5vw,64px)}
+.hero h1{font-size:clamp(34px,5.2vw,54px);line-height:1.04;font-weight:800;margin:0 0 16px;letter-spacing:-.01em}
+.hero p{margin:0 0 12px;color:#d6e6de;max-width:60ch}
+.hero img{border-radius:14px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.meta{font-size:14px;color:#a9bdb3}
+.pix{display:flex;gap:6px;margin-bottom:18px}.pix i{width:14px;height:14px;display:block}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:6px;padding-block:8px;overflow-x:auto}
+nav a{flex:none;padding:10px 12px;border-radius:999px;text-decoration:none;color:var(--ink);font-size:14.5px;font-weight:500}
+nav a:hover,nav a:focus-visible{background:var(--mint);outline:none}
+section{padding-block:clamp(32px,5vw,64px);border-bottom:1px solid var(--line)}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.08;margin:0 0 8px;font-weight:800}
+h3{font-size:19px;margin:26px 0 8px}
+.lead{font-size:18.5px;max-width:68ch;margin:0 0 20px}
+.when{font-size:14.5px;color:var(--mute);margin:0 0 14px}
+.tag{display:inline-block;background:var(--mint);border-radius:6px;padding:1px 8px;font-size:13.5px;font-weight:600;margin-right:6px;color:var(--ink)}
+ul{padding-left:20px;margin:8px 0}li{margin:4px 0}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:18px}
+.days div{background:var(--card);border-radius:12px;padding:16px 18px}
+.days h4{margin:0 0 6px;font-size:17px}
+.days p{margin:0;font-size:15.5px}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal figure{margin:0}
+.gal figure.wide{grid-column:1/-1}
+.gal img{border-radius:10px;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--card)}
+.gal figure.tall img{aspect-ratio:3/4}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:4px}
+.quote{border-left:4px solid var(--green);padding:4px 0 4px 14px;margin:18px 0;font-size:18px;font-weight:600}
+.qa{display:grid;gap:12px;margin-top:8px}
+.qa div{background:var(--card);border-radius:12px;padding:14px 18px}
+.qa h4{margin:0 0 4px;font-size:16.5px}
+.qa p{margin:0;font-size:15.5px}
+details{margin-top:22px;background:var(--card);border-radius:12px}
+summary{cursor:pointer;padding:14px 16px;font-weight:600;min-height:44px}
+details pre{white-space:pre-wrap;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;padding:0 16px 16px;margin:0;max-height:520px;overflow:auto}
+.album{columns:3 260px;column-gap:12px}
+.album figure{margin:0 0 12px;break-inside:avoid;background:var(--card);border-radius:12px;padding:8px}
+.album img{border-radius:8px;width:100%;height:auto}
+.album figcaption{padding:4px 4px 0}
+.album figcaption b{display:block;color:var(--ink);font-weight:600}
+.vid{position:relative;display:block;border-radius:12px;overflow:hidden;text-decoration:none;color:#fff;background:#000;margin:18px 0 6px}
+.vid img{width:100%;aspect-ratio:16/9;object-fit:cover;opacity:.85;transition:opacity .2s}
+.vid.tt img{aspect-ratio:3/4;max-height:520px}
+.vid:hover img,.vid:focus-visible img{opacity:1}
+.vid span{position:absolute;left:14px;bottom:14px;display:inline-flex;align-items:center;gap:10px;background:rgba(0,0,0,.72);padding:10px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.vid span::before{content:"";border-left:12px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent}
+.vid:focus-visible{outline:3px solid var(--purple);outline-offset:3px}
+.emb{position:relative;margin:18px 0 6px;border-radius:12px;overflow:hidden;background:#000;aspect-ratio:16/9}
+.emb.tt{aspect-ratio:9/16;max-width:340px}
+.emb iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.clips{font-size:15px;color:var(--mute)}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:999px;background:var(--mint);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+footer{padding-block:28px;font-size:14px;color:var(--mute)}
+@media(max-width:820px){.hero,.two{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header>
+ <div class="w hero">
+  <div>
+   <div class="pix"><i style="background:#2da44e"></i><i style="background:#6fe0b4"></i><i style="background:#8a63ff"></i><i style="background:#cdeee0"></i></div>
+   <h1>Universe 2026 with Logitech and the MX Collective</h1>
+   <p>Away from the session halls, a good part of my Universe was spent with the Logitech MX team and fellow MX Collective members: a launch evening the night before the conference, two days around the Logitech booth and its MX Challenge, and a long conversation with Kristian Serrano on the Fort Mason waterfront. Logitech invited me over from England to attend and report back to the MX Collective community.</p>
+   <p class="meta">27 to 29 October 2026 · San Francisco · Times are San Francisco time (PDT)</p>
+  </div>
+  <img src="img/kris_2.jpg" alt="Kristian Serrano laughing and gesturing mid-conversation on the Fort Mason waterfront, with a pier shed and Alcatraz behind">
+ </div>
+</header>
+
+<nav aria-label="Sections"><div class="w scroll">
+ <a href="#overview">Overview</a><a href="#launch">Launch night</a><a href="#booth">At the booth</a><a href="#kristian">Interview with Kristian</a><a href="#album">Snapshot album</a>
+</div></nav>
+
+<main>
+<section id="overview"><div class="w">
+ <h2>Three days with the MX crowd</h2>
+ <p class="lead">Logitech used Universe to launch a mouse made for developers and to put its SDK-driven MX Keypad in front of the people most likely to build on it. For me it was a chance to finally meet in person the community I spend so much time with online.</p>
+ <div class="days">
+  <div><h4>Tuesday 27 October</h4><p>Flew in over Greenland, drove into the city at sunset and went straight to a Logitech evening for MX Collective members and creators, where the MX Master 4 Developer Edition and the MX Keypad were introduced.</p></div>
+  <div><h4>Wednesday 28 October</h4><p>Between sessions, time at the Logitech booth ("Your keys to flow"), watching people race the MX Challenge and pick up MX tote bags, and a sunny break by the water with the Golden Gate Bridge behind.</p></div>
+  <div><h4>Thursday 29 October</h4><p>Back to the booth to check the MX Challenge leaderboard, then outside in the courtyard to unbox a present from the Logitech MX team.</p></div>
+  <div><h4>Kristian Serrano</h4><p>A 19-minute interview with fellow founding member and MX Collective moderator Kristian on how he builds Logitech plugins with GitHub Copilot, his favourite devices, and what stood out for him at Universe.</p></div>
+ </div>
+</div></section>
+
+<section id="launch"><div class="w two">
+ <div>
+  <h2>Launch night: a mouse for developers</h2>
+  <p class="when"><span class="tag">Tuesday 27 October</span>Evening, about 7:15 PM · Logitech event for creators and the MX Collective</p>
+  <p class="lead">The night before Universe opened, Logitech gathered a small group of community members and content creators to introduce two products built with developers in mind.</p>
+  <ul>
+   <li><b>MX Master 4 Developer Edition.</b> The MX team explained that a mouse is one of the things people touch most in a day, so the limited edition was designed to "celebrate the developers, celebrate you", with design details and Easter eggs drawn from developers' daily workflows. They asked everyone to look for them and send feedback.</li>
+   <li><b>MX Keypad as a blank canvas.</b> The product lead from Logitech's New Ventures team described it as the first Logitech product that is SDK driven. It was deliberately not meant to be used "as is": the point is for developers to build on it and adapt it to how they work, alongside the mouse and the rest of the ecosystem.</li>
+   <li><b>Creators.</b> A creator who had shot content for Logitech in Helsinki talked about seeing a big production come together and thanked Felix, Valeria and the team for their hospitality.</li>
+   <li><b>An invitation for the next day</b> to meet at the booth and talk through what the community could make with the products.</li>
+  </ul>
+  <p class="quote">"It's the first Logitech product that is SDK driven."</p>
+ </div>
+ <div class="gal">
+  <figure class="tall"><img src="img/d27_1916.jpg" alt="Three guests standing at the top of lit steps inside a wood-panelled bar at the Logitech evening"><figcaption>At the Logitech launch evening</figcaption></figure>
+  <figure class="tall"><img src="img/d27_1858.jpg" alt="Victorian front steps decorated for Halloween with pumpkins, skeletons and cobwebs"><figcaption>Halloween steps on the way there</figcaption></figure>
+  <figure class="wide"><img src="img/d27_1807.jpg" alt="San Francisco skyline with Salesforce Tower at sunset seen from the freeway"><figcaption>Driving into San Francisco at sunset</figcaption></figure>
+ </div>
+</div></section>
+
+<section id="booth"><div class="w two">
+ <div>
+  <h2>At the Logitech booth</h2>
+  <p class="when"><span class="tag">Wednesday 28 and Thursday 29 October</span>Logitech booth, Fort Mason</p>
+  <p class="lead">The booth carried the line "Your keys to flow", with zones for mastering your workflow and an "AI control center", and the MX Master 4 Developer Edition on sale in limited quantities.</p>
+  <ul>
+   <li><b>The MX Challenge</b> invited people to "step into the Logitech MX Challenge and put your workflow skills to the test", with the fastest time winning. The leaderboard was billed as "Where devs compete for digital glory".</li>
+   <li><b>Prizes:</b> first place won an MX Keypad, an MX Master 4 Developer Edition and MX Keys; second and third won an MX Master 4 Developer Edition and an MX Keypad.</li>
+   <li><b>The leader</b> on Thursday afternoon had a time of 12.5 seconds, nearly ten seconds clear of second place.</li>
+   <li><b>MX Collective cards</b> on the tables pointed visitors to the community, and green MX tote bags were everywhere by the end of Wednesday.</li>
+   <li><b>A present from the MX team.</b> On Thursday afternoon I unboxed a gift from the Logitech MX team in the courtyard. I knew one of the products was in the box, but not what else.</li>
+  </ul>
+  <div class="emb tt"><iframe src="https://www.tiktok.com/player/v1/7702245742726991136?description=1&rel=0" title="Unboxing a present from the Logitech MX team on TikTok" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+  <p class="clips"><a href="https://www.tiktok.com/@furtiveloki/video/7702245742726991136" target="_blank" rel="noopener">Watch on TikTok</a></p>
+ </div>
+ <div class="gal">
+  <figure class="wide"><img src="img/d28_1628.jpg" alt="The Logitech booth with its Your keys to flow banner and people trying devices"><figcaption>The Logitech booth on Wednesday afternoon</figcaption></figure>
+  <figure><img src="img/d28_1609.jpg" alt="People at a table with laptops in front of an MX Challenge leaderboard screen, with MX Collective and MX Challenge cards on the table"><figcaption>MX Challenge attempts, with MX Collective cards on the table</figcaption></figure>
+  <figure><img src="img/d28_1629.jpg" alt="Three visitors smiling in front of the booth holding green MX tote bags"><figcaption>MX tote bags all round</figcaption></figure>
+  <figure><img src="img/d29_1459.jpg" alt="Visitors with coffees and MX bags beside the Think you're fast MX Challenge sign"><figcaption>"Think you're fast?" on Thursday</figcaption></figure>
+  <figure><img src="img/d29_1456.jpg" alt="Close-up of the MX Master Series Challenge 2026 leaderboard on a screen"><figcaption>The leaderboard on Thursday</figcaption></figure>
+  <figure class="tall wide"><img src="img/d29_1706.jpg" alt="Me at a courtyard bench with a black Logitech box, captioned Unboxing a present from the Logitech MX team" style="aspect-ratio:auto;max-height:640px;width:auto;margin-inline:auto"><figcaption>Unboxing a present from the Logitech MX team</figcaption></figure>
+ </div>
+</div></section>
+
+<section id="kristian"><div class="w two">
+ <div>
+  <h2>Interview with Kristian Serrano</h2>
+  <p class="when"><span class="tag">Fort Mason waterfront</span>19 minutes · Kristian Serrano, web developer and designer, MX Collective moderator</p>
+  <div class="emb"><iframe src="https://www.youtube-nocookie.com/embed/kaaz9x9Zg4Y" title="Interview with Kristian Serrano on YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+  <p class="clips"><a href="https://www.youtube.com/watch?v=kaaz9x9Zg4Y" target="_blank" rel="noopener">Watch on YouTube</a></p>
+  <p class="clips">Short clips on TikTok: <a href="https://www.tiktok.com/@furtiveloki/video/7704078653113650454" target="_blank" rel="noopener">Kristian's favourite devices</a> · <a href="https://www.tiktok.com/@furtiveloki/video/7708426223994686742" target="_blank" rel="noopener">his standout session and lever</a></p>
+  <p class="lead">Kristian and I are both founding members of the MX Collective, and after many Zoom calls and Discord threads this was our first proper conversation in person.</p>
+  <div class="qa">
+   <div><h4>About Kristian</h4><p>He lives in Atlanta, Georgia, and is a web developer and designer who has done everything from user interface design, usability testing and user interviews to front-end development. Having both halves means he thinks about the user experience while he builds.</p></div>
+   <div><h4>The road to the MX Collective</h4><p>He started with MX Keys and an MX Master 3 during the pandemic and gradually added a StreamCam, Litra lights and more. The MX Creative Console hooked him, because it had an SDK and fitted into one ecosystem and one app. Joe Santucci picked up his Reddit feature requests, which led him into the Options+ community server, and then into the MX Collective when it launched. He has been a moderator since about January.</p></div>
+   <div><h4>Building plugins with GitHub Copilot</h4><p>He did not know C#, but with GitHub Copilot and his development experience he could steer it and keep to good practice (DRY code, shared code, constants). His plugins solve his own problems: a Litra lights plugin and a controller for the Z407 speakers, whose wireless puck is slow to connect and useless if lost. Marketplace downloads show other people had the same needs. He also took part in the DevStudio challenge and hopes it runs again.</p></div>
+   <div><h4>Favourite devices (not the new mouse or keypad)</h4><p>Litra lights controlled from the keypad, Keys-to-Go with the MX Mobifold as a travel set, and the MX Brio, whose show mode flips the image when the camera is tilted down. His next idea is to have the Brio's presence and lighting detection adjust his Litra lights, once he stops it getting stuck in a loop.</p></div>
+   <div><h4>Other plugins and tools</h4><p>He likes the XKCD plugin and the official Claude Code and VS Code plugins. He built a VS Code extension that takes the commands registered by other extensions and imports them into the Logi command manager in one batch, so a single keypad button can drive Claude Code.</p></div>
+   <div><h4>His Universe highlight</h4><p>GitHub's open source lever, a single command with verbs for running multiple agents at once (automate, refactor and more). He wants to use it to automate tests, reviews and pull requests in plugin development. I had been in the same session and liked the idea of a refactor loop triggered after each push, which might work for us on GitLab too if it is built from skills.</p></div>
+   <div><h4>Finding the time</h4><p>"I have a superpower called ADHD," he joked. In reality much of his work is now with agents, so he checks Discord while an agent is working, and spends late nights on his own projects.</p></div>
+  </div>
+  <details data-t="kristian"><summary>Full interview transcript</summary><pre>Loading…</pre></details>
+ </div>
+ <div class="gal">
+  <figure class="wide"><img src="img/kris_1.jpg" alt="Kristian explaining something with both hands, Alcatraz and a pier shed across the water"><figcaption>Kristian on how he got into MX devices</figcaption></figure>
+  <figure><img src="img/kris_3.jpg" alt="Kristian listening with hands resting on the railing"><figcaption>Talking plugins and the Z407 controller</figcaption></figure>
+  <figure><img src="img/kris_2.jpg" alt="Kristian laughing and gesturing towards the bay"><figcaption>"A superpower called ADHD"</figcaption></figure>
+ </div>
+</div></section>
+
+<section id="album"><div class="w">
+ <h2>Snapshot album</h2>
+ <p class="lead">Everything from the trip that was not a conference session, in order.</p>
+ <div class="album">
+  <figure><img src="img/d27_1451.jpg" alt="Snow-covered mountains and glacial rivers seen from the plane"><figcaption><b>Over Greenland</b>Tuesday, on the flight in</figcaption></figure>
+  <figure><img src="img/d27_1807.jpg" alt="San Francisco skyline at sunset from the freeway"><figcaption><b>Arriving in San Francisco</b>Tuesday, 6:07 PM</figcaption></figure>
+  <figure><img src="img/d27_1858.jpg" alt="Halloween-decorated Victorian steps"><figcaption><b>Halloween in the neighbourhood</b>Tuesday, 6:58 PM</figcaption></figure>
+  <figure><img src="img/d27_1916.jpg" alt="Guests at the Logitech launch evening"><figcaption><b>Logitech launch evening</b>Tuesday, 7:16 PM</figcaption></figure>
+  <figure><img src="img/d28_1422.jpg" alt="Selfie by the water with the Golden Gate Bridge in the distance"><figcaption><b>A break by the bay</b>Wednesday, 2:22 PM</figcaption></figure>
+  <figure><img src="img/d28_1609.jpg" alt="MX Challenge attempts at the Logitech booth"><figcaption><b>The MX Challenge</b>Wednesday, 4:09 PM</figcaption></figure>
+  <figure><img src="img/d28_1628.jpg" alt="The Logitech booth"><figcaption><b>Your keys to flow</b>Wednesday, 4:28 PM</figcaption></figure>
+  <figure><img src="img/d28_1629.jpg" alt="Visitors with MX tote bags"><figcaption><b>MX bags</b>Wednesday, 4:29 PM</figcaption></figure>
+  <figure><img src="img/d28_1715.jpg" alt="Alcatraz in golden evening light across the bay"><figcaption><b>Alcatraz from Fort Mason</b>Wednesday, 5:15 PM</figcaption></figure>
+  <figure><img src="img/kris_1.jpg" alt="Kristian Serrano being interviewed on the waterfront"><figcaption><b>Interviewing Kristian</b>Fort Mason waterfront</figcaption></figure>
+  <figure><img src="img/d29_1456.jpg" alt="MX Challenge leaderboard"><figcaption><b>The leaderboard</b>Thursday, 2:56 PM</figcaption></figure>
+  <figure><img src="img/d29_1459.jpg" alt="Visitors by the MX Challenge sign"><figcaption><b>Think you're fast?</b>Thursday, 2:59 PM</figcaption></figure>
+  <figure><img src="img/d29_1706.jpg" alt="Unboxing a present from the Logitech MX team"><figcaption><b>A present from the MX team</b>Thursday, 5:06 PM</figcaption></figure>
+ </div>
+ <p style="margin-top:24px"><a class="back" href="../">Read the session recap</a></p>
+</div></section>
+</main>
+<footer><div class="w">© 2026 Furtive Loki. My words and photos are licensed CC BY-NC 4.0. Logos, trademarks and other brand materials belong to their respective owners. <a href="https://github.com/furtiveloki/universe-2026/blob/main/LICENSE.md">Licence details</a></div></footer>
+
+
+<script>
+for(const d of document.querySelectorAll('details[data-t]')){
+ d.addEventListener('toggle',async()=>{
+  const pre=d.querySelector('pre');
+  if(!d.open||pre.dataset.ok)return;
+  try{const r=await fetch('t/'+d.dataset.t+'.txt');pre.textContent=await r.text();pre.dataset.ok=1}
+  catch(e){pre.textContent='The transcript could not be loaded.'}
+ });
+}
+</script>
+<dialog id="lb" aria-label="Photo viewer">
+ <figure><img id="lbimg" alt=""><figcaption id="lbcap"></figcaption></figure>
+ <button class="lbb lbx" type="button" aria-label="Close">×</button>
+ <button class="lbb lbp" type="button" aria-label="Previous photo">‹</button>
+ <button class="lbb lbn" type="button" aria-label="Next photo">›</button>
+</dialog>
+<style>
+.zoom{cursor:zoom-in}
+.zoom:focus-visible{outline:3px solid var(--purple);outline-offset:3px}
+#lb{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:rgba(10,8,12,.94);color:#f4ecf1}
+#lb::backdrop{background:rgba(10,8,12,.94)}
+#lb figure{margin:0;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:56px 64px 20px}
+#lb img{max-width:100%;max-height:calc(100dvh - 120px);width:auto;height:auto;object-fit:contain;border-radius:8px}
+#lb figcaption{font-size:15px;text-align:center;max-width:70ch;color:#e9d9e2}
+.lbb{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:999px;width:48px;height:48px;font-size:28px;line-height:1;cursor:pointer}
+.lbb:hover,.lbb:focus-visible{background:rgba(255,255,255,.28);outline:none}
+.lbx{top:12px;right:12px}.lbp{left:12px;top:50%;transform:translateY(-50%)}.lbn{right:12px;top:50%;transform:translateY(-50%)}
+@media(max-width:600px){#lb figure{padding:56px 8px 72px}.lbp,.lbn{top:auto;bottom:12px;transform:none}}
+</style>
+<script>
+{
+const lb=document.getElementById('lb'),im=document.getElementById('lbimg'),cap=document.getElementById('lbcap');
+let list=[],k=0;
+const show=i=>{k=(i+list.length)%list.length;const el=list[k];im.src=el.currentSrc||el.src;im.alt=el.alt;cap.textContent=el.closest('figure')?.querySelector('figcaption')?.textContent||el.alt};
+const open=el=>{list=[...document.querySelectorAll('img.zoom')];show(list.indexOf(el));lb.showModal()};
+const prep=()=>document.querySelectorAll('main img, header img').forEach(el=>{if(el.classList.contains('zoom')||el.closest('a'))return;el.classList.add('zoom');el.tabIndex=0;el.setAttribute('role','button');el.title='Click to enlarge'});
+prep();
+document.addEventListener('click',e=>{const el=e.target.closest('img.zoom');if(el&&!lb.open)open(el)});
+document.addEventListener('keydown',e=>{
+ if(lb.open){if(e.key==='ArrowRight')show(k+1);else if(e.key==='ArrowLeft')show(k-1);return}
+ const el=document.activeElement;if(el&&el.matches&&el.matches('img.zoom')&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(el)}
+});
+lb.querySelector('.lbx').onclick=()=>lb.close();
+lb.querySelector('.lbp').onclick=()=>show(k-1);
+lb.querySelector('.lbn').onclick=()=>show(k+1);
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.tagName==='FIGURE')lb.close()});
+}
+</script>
+
+</body>
+</html>

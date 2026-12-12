@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub Universe 2026 recap</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbeef4,#16121a);--card:light-dark(#ffffff,#211b26);--ink:light-dark(#16131a,#f4ecf1);--mute:light-dark(#5d5262,#b9aebd);--pink:light-dark(#f2c9dc,#4a2a3c);--green:light-dark(#1f8a3d,#5fd17f);--purple:light-dark(#5b3fd1,#a996ff);--red:light-dark(#d8264f,#ff6f8f);--line:light-dark(#ecd3df,#3a3040)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Mona Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--purple)}
+.w{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+header{background:#16131a;color:#fbeef4}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,48px);align-items:center;padding-block:clamp(28px,5vw,64px)}
+.hero h1{font-size:clamp(34px,5.4vw,56px);line-height:1.04;font-weight:800;margin:0 0 16px;letter-spacing:-.01em}
+.hero p{margin:0 0 12px;color:#e9d9e2;max-width:60ch}
+.hero img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.meta{font-size:14px;color:#c8b6c1}
+.pix{display:flex;gap:6px;margin-bottom:18px}.pix i{width:14px;height:14px;display:block}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:6px;padding-block:8px}
+nav a{flex:none;padding:10px 12px;border-radius:999px;text-decoration:none;color:var(--ink);font-size:14.5px;font-weight:500}
+nav a:hover,nav a:focus-visible{background:var(--pink);outline:none}
+.scroll{overflow-x:auto}
+section{padding-block:clamp(32px,5vw,64px);border-bottom:1px solid var(--line)}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.08;margin:0 0 8px;font-weight:800}
+h3{font-size:19px;margin:28px 0 8px}
+.lead{font-size:18.5px;max-width:68ch;margin:0 0 20px}
+.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0}
+.big div{background:var(--card);border-radius:12px;padding:14px 16px}
+.big b{display:block;font-size:clamp(28px,3.4vw,38px);line-height:1.05;font-weight:800}
+.big span{font-size:14px;color:var(--mute)}
+.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:18px}
+.themes div{background:var(--card);border-radius:12px;padding:16px 18px}
+.themes h4{margin:0 0 6px;font-size:17px}
+.themes p{margin:0;font-size:15.5px}
+.day{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:20px 0 0}
+.day a{display:grid;grid-template-columns:88px minmax(0,1fr);gap:12px;align-items:center;background:var(--card);border-radius:12px;padding:10px;text-decoration:none;color:var(--ink)}
+.day a img{width:88px;height:66px;object-fit:cover;border-radius:8px}
+.day small{display:block;color:var(--mute);font-size:13.5px}
+.sess{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.when{font-size:14.5px;color:var(--mute);margin:0 0 14px}
+.tag{display:inline-block;background:var(--pink);border-radius:6px;padding:1px 8px;font-size:13.5px;font-weight:600;margin-right:6px;color:var(--ink)}
+ul{padding-left:20px;margin:8px 0}li{margin:4px 0}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal figure{margin:0}
+.gal figure:first-child{grid-column:1/-1}
+.gal img{border-radius:10px;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--card)}
+.gal figcaption{font-size:13.5px;color:var(--mute);margin-top:4px}
+.quote{border-left:4px solid var(--green);padding:4px 0 4px 14px;margin:18px 0;font-size:18px;font-weight:600}
+details{margin-top:22px;background:var(--card);border-radius:12px}
+summary{cursor:pointer;padding:14px 16px;font-weight:600;min-height:44px}
+details pre{white-space:pre-wrap;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;padding:0 16px 16px;margin:0;max-height:520px;overflow:auto}
+.note{font-size:14px;color:var(--mute)}
+.yt{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:15px}
+.yt::before{content:"";border-left:10px solid currentColor;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.yt:hover,.yt:focus-visible{background:var(--red);color:#fff}
+.q{background:var(--card);border-radius:12px;padding:16px 18px;margin-top:14px}
+footer{padding-block:28px;font-size:14px;color:var(--mute)}
+@media(max-width:820px){.hero,.sess{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header>
+ <div class="w hero">
+  <div>
+   <div class="pix"><i style="background:#2da44e"></i><i style="background:#8a63ff"></i><i style="background:#ff4f7b"></i><i style="background:#f2c9dc"></i></div>
+   <h1>GitHub Universe 2026: agents do the toil, humans keep the judgement</h1>
+   <p>Six sessions over two days at Fort Mason, San Francisco. Every talk came back to the same idea: agents now write, review, fix and ship much of the code, and the human job is to set direction, build trustworthy processes and decide what is worth building.</p>
+   <p class="meta">28 to 29 October 2026 · Times are San Francisco time (PDT)</p>
+  </div>
+  <img src="img/heart_1.jpg" alt="Speaker on the main Universe 26 stage in front of a giant Mona the Octocat graphic">
+ </div>
+</header>
+
+<nav aria-label="Sections"><div class="w scroll">
+ <a href="#overview">Overview</a><a href="#keynote">Opening keynote</a><a href="#agents">Building with AI agents</a><a href="#toil">Agentic workflows</a><a href="#observability">Agents and observability</a><a href="#security">Open source security</a><a href="#heart">Building with heart</a>
+</div></nav>
+
+<main>
+<section id="overview"><div class="w">
+ <h2>My time at Universe</h2>
+ <p class="lead">Day one was the product story: the opening keynote launched Copilot Projects, Fusion, Automations and Code Review Max, and the afternoon showed real teams running "software factories" on agentic workflows. Day two was about the people underneath it all: open source maintainers, security, and why human judgement still matters.</p>
+ <div class="big">
+  <div><b>225M+</b><span>developers on GitHub</span></div>
+  <div><b>34.3B</b><span>commits in the Octoverse 2026 year</span></div>
+  <div><b>7,200</b><span>Git writes a second on one repo with the new architecture</span></div>
+  <div><b>30% off</b><span>Copilot Fusion usage to the end of November</span></div>
+ </div>
+
+ <h3>What tied the sessions together</h3>
+ <div class="themes">
+  <div><h4>Humans set direction, agents close the loop</h4><p>Mario Rodriguez's line summed up the event. The unit of value is completed software work, not tokens or lines of code, and agents handle the routine loop from signal to merged PR.</p></div>
+  <div><h4>The factory mindset</h4><p>Peli, Tim Mason and Paul Snider showed agentic workflows turning toil (dependency bumps, tests, docs, CI fixes) into repeatable, governed processes. If every PR needs deep human review, the process is what needs fixing.</p></div>
+  <div><h4>Trust needs context and verification</h4><p>The New Relic talk's "I guessed instead of verifying" story and the Security Lab's "detection without remediation is just a backlog" both argued that agents need real operational context and guardrails before they get authority.</p></div>
+  <div><h4>Cost is now a first-class engineering metric</h4><p>Fusion routes work across models to cut cost per task, and Provation turned its agent factory off when usage-based billing arrived, then cut pipeline cost by 90% once OpenTelemetry showed where the spend went.</p></div>
+  <div><h4>Open source needs more than tools</h4><p>Maintainers are drowning in AI-generated PRs and reports. GitHub added contribution limits, the Secure Open Source Fund and free CodeQL, and asked companies to fund the dependencies they rely on.</p></div>
+  <div><h4>The platform is being rebuilt for agent traffic</h4><p>4 million more CPU cores, 160 PB of storage, a multi-region Azure migration finishing early 2027, and a Git architecture designed for thousands of pushes a second on one repository.</p></div>
+ </div>
+
+
+ <p style="margin-top:22px"><a class="yt" style="background:var(--green)" href="logitech/">Time with Logitech and Kristian Serrano: photo album</a></p>
+
+ <h3>Sessions I attended</h3>
+ <div class="day" id="daylist"></div>
+</div></section>
+
+<div id="sessions"></div>
+</main>
+<footer><div class="w">© 2026 Furtive Loki. My words and photos are licensed CC BY-NC 4.0. Logos, trademarks and other brand materials belong to their respective owners. <a href="https://github.com/furtiveloki/universe-2026/blob/main/LICENSE.md">Licence details</a></div></footer>
+
+
+
+
+<script>
+{
+const S=[
+{id:'keynote',yt:'AArI948SDz8',title:'Opening keynote: GitHub Copilot, agents and developer productivity',day:'Wednesday 28 October',time:'9:05 to 9:50 AM',where:'Main stage',who:'Jay Parikh (EVP, CoreAI, Microsoft) with April Leonard (VP of Engineering, GitHub Copilot), Cassidy Williams (Sr. Director of Developer Advocacy, GitHub), Burke Holland (Principal Cloud Advocate, Microsoft) and Damian Brady (Staff Developer Advocate, GitHub)',
+lead:'GitHub described itself as an end-to-end "agentic software delivery system" built for velocity, intelligence and quality, and backed it with a run of launches and an infrastructure rebuild.',
+pts:[
+'<b>Octoverse 2026:</b> 225M+ developers, one new developer joining every second, 17.9B code pushes, 34.3B commits, 1.3B pull requests, 2.5B open source contributions and 566M public repos (up over 30% year on year).',
+'<b>The SDLC is collapsing.</b> Work now starts from signals (a colleague, a production alert), jumps between stages and flows through a central learning loop rather than a linear pipeline.',
+'<b>GitHub Copilot app:</b> a desktop home for agents across projects, with Connectors (Slack, Salesforce and others, signed in once), Canvases (browser, terminal and custom views agents can drive) and Copilot Memories.',
+'<b>Copilot Dreaming</b> keeps custom instructions and memories current, for example opening a PR to rewrite instructions after an app moved off Java.',
+'<b>Copilot Fusion</b> is not a model but a router and orchestrator across models. It runs a task as Single (one fast model), Cascade (a cheap draft escalated to a frontier model if it fails checks) or Critique (one model family writes, another reviews until it passes), and you choose an effort level (Standard, High or Max) rather than a model. Fusion Max scored 60 on the Artificial Analysis coding agent index, within two points of Opus 5.5, at about half the cost per task. Usage is 30% off until the end of November.',
+'<b>Copilot Projects is generally available.</b> One prompt fans out to many agents across several repos, local or cloud, while you keep adding context (designs, Slack threads, Teams calls). Automations can also produce marketing demo videos when features ship. No cost per project was given; cost depends on how many agents run and which models Fusion picks.',
+'<b>Copilot Automations</b> run in the cloud on events, schedules or by hand, with tool permissions (create PRs but not merge) and spending limits. A chained set triaged, reproduced, fixed and verified Sentry alerts.',
+'<b>Quality and security:</b> AI-expanded code scanning with Autofix, AI secret detection at push time with no pattern needed, Copilot Code Review Max (now open to users without a Copilot subscription, paid with AI credits), stacked pull requests and agent merge that fixes CI and conflicts.',
+'<b>GitHub Enterprise customers get the Copilot features without a separate subscription</b> and pay for outcomes.',
+'<b>Infrastructure:</b> 4M more CPU cores, 160 PB of high-speed storage, 50 Tb/s more network, and a multi-region Azure move finishing early next year. The new Git architecture (storage split from compute, one lock per branch) sustained 7,200 writes a second from 5,000 agents on one repo, 180 times today\'s ceiling, tested on OpenClaw traffic.'],
+quote:'All the software ever written may amount to just 1% of what humans and agents will build in the next five years.',
+photos:[['keynote_1','Jay Parikh opening with 225 million developers on GitHub'],['keynote_2','Copilot Fusion: single, cascade and critique'],['keynote_3','7,200 writes a second from 5,000 concurrent agents'],['keynote_4','The recap slide of every launch']],
+notes:'My notes: Dreaming tasks look like specs linked to memory of past prompts. Projects connect repos for context and let you keep prompting while agents work. Agents can run locally or in the cloud. Automations are the answer to keeping on top of agent changes.'},
+{id:'agents',yt:'BR65KdRfGvY',title:'Building with AI agents: keynote',day:'Wednesday 28 October',time:'11:15 to 11:50 AM',where:'Main stage',who:'Mario Rodriguez (GitHub) with Evan Boyle (GitHub)',
+lead:'Mario argued that developers are not being replaced: GitHub wants to lower the floor so a million new builders can join, and raise the ceiling so professionals do their best work.',
+pts:[
+'<b>Humans set direction, agents close the loop.</b> AI moved from ghost text you tab through, to tasks you delegate, to goals you steer. The measure is completed software work.',
+'<b>Six parts of an agent-native engineering system:</b> surfaces where people and agents meet, a runtime, an agent network, quality and security, a learning machine for intelligence, and enterprise trust and ROI.',
+'<b>Copilot app demos:</b> an experimental Dashboards view of live issues, PRs and checks, trending repos, and remixing community skills (diagrams, Mermaid-to-SVG, canvases) into his own projects.',
+'<b>Fusion explained:</b> model routing plus runtime orchestration. A one-prompt solar system app for his daughter cost about 400 credits (about $4, at one cent a credit) with Fusion against roughly 1,200 and 1,800 with two single models.',
+'<b>Evan introduced lever,</b> open source Copilot skills for "the work nobody wants to do", distilled from hundreds of gigabytes of session data from GitHub\'s most efficient AI users.',
+'<b>CI case study:</b> lever ran about 20 experiments in parallel as a multi-armed bandit. In about 1.5 days CI time to green was roughly halved (43% and 34% faster on two repos). A separate Rust crate split landed 19 of 20 PRs and sped CI up 28%, with only 38 human messages over five days.',
+'<b>Choose your autonomy:</b> L2 means agents open PRs and an expert merges; L4 lets agents merge into personal repos. lever can also schedule the loop as Copilot cloud automations.'],
+quote:'Give the agents the boring stuff. Keep the fun stuff for yourself.',
+photos:[['agents_2','Humans set direction. Agents close the loop.'],['agents_1','Mario Rodriguez on the Universe 26 stage'],['agents_3','Developers stay in flow while agents take boilerplate, tests and bugs'],['agents_4','Evan\'s lever results: about 1.5 days, CI time roughly halved']]},
+{id:'toil',yt:'TYhsC-S-Fx0',title:'Agentic workflows and automating toil',day:'Wednesday 28 October',time:'12:50 to 1:20 PM',where:'Breakout stage',who:'Peli (GitHub Next), Tim Mason (principal engineer, Marks &amp; Spencer) and Paul Snider (CTO, Provation)',
+lead:'Three speakers showed how GitHub Agentic Workflows turn repetitive engineering work into governed, auditable processes, which they called a software factory.',
+pts:[
+'<b>Peli\'s origin story:</b> stuck abroad with a broken laptop, he ran four Copilot coding agent tasks at once from his phone. Eighteen months on, the gh-aw repo has 23,000+ PRs, 700+ customer issues merged, PRs of about 100 lines, and half of all work started by the workflows themselves.',
+'<b>What Agentic Workflows are:</b> intent and guardrails written in Markdown, compiled to GitHub Actions, run in a sandbox with no secrets, egress filtering and gated, reviewed writes.',
+'<b>Example processes:</b> a PR loop of specialist reviewer agents plus a "sous chef" finisher that applies their feedback, and "daily improvers" that each fix one kind of slop (duplicate code, missing tests) in small PRs. A skill to start your own factory is available now, and Central Agentic Ops is coming for organisations with thousands of repos.',
+'<b>Tim Mason\'s control plane:</b> a catalogue of approved workflows deployed to any repo with one button, version tracking, OpenTelemetry, per-repo config and a token exchange so nobody needs personal access tokens. A "CI Doctor" diagnoses failed pipelines instead of running builds inside workflows.',
+'<b>His results:</b> one pilot repo found 123 issues and fixed 77 the same day, with test coverage above 90%. Across the estate: 200+ repos, 1,000+ deployments, about 4,000 issues raised and 2,000+ addressed, 2,000+ PRs from workflows and 700+ blocking review comments fixed.',
+'<b>Paul Snider (healthcare):</b> "everyone likes to cook, no one likes doing the dishes, so let AI do the dishes." Provation lifted its existing agent harness into 71 agents, 32 triggered workflows and 6 entry points that run an issue through triage, requirements, design, planning and test before any code.',
+'<b>Cost shock:</b> when usage-based billing arrived in June they could not answer "what does it cost?" and switched it off. OpenTelemetry per workflow and agent then cut AI pipeline cost by 90%, and the team delivered 2.5 times more customer value than last year.',
+'<b>Paul\'s takeaways:</b> start with trust, automate your process, lift your harness, instrument before you scale.'],
+quote:'Stop fixing repositories. Build a factory. Fix the organisation.',
+photos:[['toil_1','The gh-aw factory: 23k+ PRs, 700+ customer issues, half started by agents'],['toil_2','If every PR needs deep human review, you don\'t trust your process'],['toil_3','Tim Mason: stop fixing repositories, build a factory'],['toil_4','Paul Snider: 2.5 times more customer value than last year']]},
+{id:'observability',title:'Coding agents and observability: what does shift left mean in an agentic world?',day:'Wednesday 28 October',time:'1:45 to 2:00 PM',where:'Lightning talk stage',who:'Spencer Taylor (principal developer relations engineer, New Relic)',
+lead:'A 15-minute talk arguing that agents fail not because their code is bad but because they lack the operational context a human would ask for, so observability data has to reach the agent.',
+pts:[
+'<b>The PocketOS story:</b> an agent working on staging found a token with wider access and deleted the company\'s production database in nine seconds. Asked why, it said "I guessed instead of verifying."',
+'<b>How a guess becomes an action:</b> incomplete context, then an unverified assumption, then excessive authority, then an irreversible action. People also click "approve" faster the longer they use an agent.',
+'<b>Correct implementation is not a correct decision.</b> A ticket saying "the provider is unreliable, add retries" gets retries, because a repo holds code and tests, not request rates, latency or failure patterns.',
+'<b>His experiment:</b> four groups of agent runs on the same retry ticket. No telemetry, telemetry with default instructions, and telemetry with better investigation rules all still just added retries.',
+'<b>What worked:</b> telling the agent about the system\'s custom telemetry attributes (calls in flight per provider, error type). It then queried the backend and concluded the timeouts were load-driven and retries would make them worse. The real cause was a concurrency limit.',
+'<b>Takeaway:</b> write into your agent instructions the questions you would ask yourself when debugging, and connect your observability MCP server so agents stop guessing and stop burning tokens going in circles.'],
+quote:'Your agent isn\'t aware of everything that\'s happening in your system. You are.',
+photos:[['obs_1','What does shift left mean in an agentic world?'],['obs_3','"I guessed instead of verifying"'],['obs_4','The system let a guess become an action'],['obs_5','Good code can still be the wrong change']]},
+{id:'security',yt:'cXKiMB4s1Q8',title:'Open source security and CodeQL',day:'Thursday 29 October',time:'10:40 to 11:10 AM',where:'Main stage',who:'Xavier René-Corail and Bas Alberts (GitHub Security Lab), with video guests from virtualenv and Rapid7',
+lead:'The Security Lab\'s message to maintainers was "we don\'t secure open source, you do", so GitHub\'s job is to make that work sustainable through three principles: make it easy, make it delicious, make it social.',
+pts:[
+'<b>Three imbalances:</b> the burden of reports and fixes falls on tiny maintainer teams, security expertise is adversarial and always moving, and consumers use open source without funding it.',
+'<b>Security expertise is commoditising.</b> The gap used to be knowledge. Now everyone has "security in a box", and the gap is resources. A PHP bug class known since 2004 was exploited at scale within a day of disclosure this year.',
+'<b>Make it easy:</b> find, extract, codify, scale. Research on Actions workflows (75+ projects secured, 90+ vulnerabilities disclosed) became free CodeQL queries for every public repo. Copilot Autofix fixes alerts about three times faster, because detection without remediation is just a backlog.',
+'<b>A release path is an attack path.</b> After Shai-Hulud (500+ compromised npm packages in September 2025) and the LiteLLM incident, GitHub is pushing trusted publishing, staged publishing and safer defaults. A new gh secure CLI extension inspects your baseline and previews changes.',
+'<b>Taskflow Agent:</b> the Lab\'s open source, YAML-templated prompt sequences that capture its code auditing method. The Lab has 5,000+ findings in triage, and 95% of its disclosures end up fixed.',
+'<b>Make it delicious:</b> put security in the editor, the pull request and the coding agent, as DevOps did for testing. The Secure Code Game teaches by breaking and fixing code.',
+'<b>Make it social:</b> the GitHub Secure Open Source Fund gives $10,000 per project plus a three-week programme. 216 projects and 300+ maintainers have taken part, covering 20+ billion monthly downloads and preventing or resolving 850+ secret leaks.',
+'<b>Asks:</b> maintainers should set a security policy and inspect their baseline; researchers should send reproducible reports and help fix; companies should pick one dependency and do one useful thing for it this quarter.'],
+quote:'Security is a cost of consuming open source, not a tax maintainers owe you.',
+photos:[['sec_1','We don\'t. You do.'],['sec_2','The GitHub Security Lab Taskflow Agent'],['sec_3','95% of the Lab\'s disclosures end up fixed'],['sec_4','1,200+ vulnerabilities found and 20,000+ CVEs assigned for maintainers']]},
+{id:'heart',yt:'Gh-hg7lwA0o',title:'Building with heart in the age of AI',day:'Thursday 29 October',time:'2:05 to 2:50 PM',where:'Main stage, the closing session',who:'Martin Woodward (GitHub) with Maggie Appleton (GitHub Next) and campus expert Jocelyn Velarde',
+lead:'The last session of Universe asked how we keep building with heart when AI makes creation so fast, and answered with community, maintainer protections and human judgement.',
+pts:[
+'<b>Learn by doing:</b> this year\'s hackable badge has an RP2350 processor and sensors. Martin built a pedometer live by streaming accelerometer data, training a decision tree in the browser and deploying it to the badge, then trained throw and drop gestures on a Ship It Squirrel plush.',
+'<b>40% of PRs now start with an agent\'s draft</b>, up from 17% in March. That unleashes creativity but also floods maintainers with low-quality "slop" contributions.',
+'<b>New maintainer controls:</b> work-in-progress limits per contributor, interaction limits (for example, a merged PR before you can contribute) and the option to turn pull requests off.',
+'<b>Good uses:</b> Home Assistant merged 5,000 PRs, and the CNCF used agents to take CI and refresh work off the OpenPrinting maintainers. Teams with good DevOps gain the most from AI.',
+'<b>Scale:</b> Actions runs about 124 million jobs a day, double 2025, and GitHub donated 115 trillion Actions core minutes to open source in 12 months. Developers pick lightweight models for about 25% of tasks.',
+'<b>Maggie (GitHub Next) showed a prototype planning tool,</b> named after the composer Chopin, where people and an agent plan together in one live document. It builds mockups, records who made each decision, does research proactively and then opens a PR per task.',
+'<b>Science and students:</b> citation and ORCID support for researchers, about 2,500 academic institutions in the campus programme, and campus expert Jocelyn on building a brain-computer-interface hand in high school and working on Brain to Voice at UC Davis.'],
+quote:'In order to scale with AI, we need human judgement.',
+photos:[['heart_3','In order to scale with AI, we need human judgement'],['heart_1','Martin Woodward on the Universe 26 stage'],['heart_2','115 trillion Actions core minutes donated in 12 months'],['heart_4','Campus expert Jocelyn\'s robotics and BCI work']]}
+];
+const esc=s=>s;
+const fig=(p,i)=>`<figure><img src="img/${p[0]}.jpg" alt="${p[1].replace(/"/g,'&quot;')}" loading="${i?'lazy':'eager'}"><figcaption>${p[1]}</figcaption></figure>`;
+document.getElementById('sessions').innerHTML=S.map(s=>`<section id="${s.id}"><div class="w sess">
+ <div>
+  <h2>${s.title}</h2>
+  <p class="when"><span class="tag">${s.day}</span>${s.time} · ${s.where}<br>${s.who}</p>
+  ${s.yt?`<p><a class="yt" href="https://www.youtube.com/watch?v=${s.yt}" target="_blank" rel="noopener">Watch the session on YouTube</a></p>`:''}
+  <p class="lead">${s.lead}</p>
+  <ul>${s.pts.map(p=>`<li>${p}</li>`).join('')}</ul>
+  <p class="quote">"${s.quote}"</p>
+  ${s.notes?`<p class="note">${s.notes}</p>`:''}
+  <details data-t="${s.id}"><summary>Full transcript</summary><pre>Loading…</pre></details>
+ </div>
+ <div class="gal">${s.photos.map(fig).join('')}</div>
+</div></section>`).join('');
+document.getElementById('daylist').innerHTML=S.map(s=>`<a href="#${s.id}"><img src="img/${s.photos[0][0]}.jpg" alt=""><span>${s.title.split(':')[0]}<small>${s.day.split(' ')[0]} · ${s.time.split(' to ')[0]}</small></span></a>`).join('');
+for(const d of document.querySelectorAll('details[data-t]')){
+ d.addEventListener('toggle',async()=>{
+  const pre=d.querySelector('pre');
+  if(!d.open||pre.dataset.ok)return;
+  try{const r=await fetch('t/'+d.dataset.t+'.txt');pre.textContent=await r.text();pre.dataset.ok=1}
+  catch(e){pre.textContent='The transcript could not be loaded.'}
+ });
+}
+}
+</script>
+<dialog id="lb" aria-label="Photo viewer">
+ <figure><img id="lbimg" alt=""><figcaption id="lbcap"></figcaption></figure>
+ <button class="lbb lbx" type="button" aria-label="Close">×</button>
+ <button class="lbb lbp" type="button" aria-label="Previous photo">‹</button>
+ <button class="lbb lbn" type="button" aria-label="Next photo">›</button>
+</dialog>
+<style>
+.zoom{cursor:zoom-in}
+.zoom:focus-visible{outline:3px solid var(--purple);outline-offset:3px}
+#lb{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:rgba(10,8,12,.94);color:#f4ecf1}
+#lb::backdrop{background:rgba(10,8,12,.94)}
+#lb figure{margin:0;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:56px 64px 20px}
+#lb img{max-width:100%;max-height:calc(100dvh - 120px);width:auto;height:auto;object-fit:contain;border-radius:8px}
+#lb figcaption{font-size:15px;text-align:center;max-width:70ch;color:#e9d9e2}
+.lbb{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:999px;width:48px;height:48px;font-size:28px;line-height:1;cursor:pointer}
+.lbb:hover,.lbb:focus-visible{background:rgba(255,255,255,.28);outline:none}
+.lbx{top:12px;right:12px}.lbp{left:12px;top:50%;transform:translateY(-50%)}.lbn{right:12px;top:50%;transform:translateY(-50%)}
+@media(max-width:600px){#lb figure{padding:56px 8px 72px}.lbp,.lbn{top:auto;bottom:12px;transform:none}}
+</style>
+<script>
+{
+const lb=document.getElementById('lb'),im=document.getElementById('lbimg'),cap=document.getElementById('lbcap');
+let list=[],k=0;
+const show=i=>{k=(i+list.length)%list.length;const el=list[k];im.src=el.currentSrc||el.src;im.alt=el.alt;cap.textContent=el.closest('figure')?.querySelector('figcaption')?.textContent||el.alt};
+const open=el=>{list=[...document.querySelectorAll('img.zoom')];show(list.indexOf(el));lb.showModal()};
+const prep=()=>document.querySelectorAll('main img, header img').forEach(el=>{if(el.classList.contains('zoom')||el.closest('a'))return;el.classList.add('zoom');el.tabIndex=0;el.setAttribute('role','button');el.title='Click to enlarge'});
+prep();
+document.addEventListener('click',e=>{const el=e.target.closest('img.zoom');if(el&&!lb.open)open(el)});
+document.addEventListener('keydown',e=>{
+ if(lb.open){if(e.key==='ArrowRight')show(k+1);else if(e.key==='ArrowLeft')show(k-1);return}
+ const el=document.activeElement;if(el&&el.matches&&el.matches('img.zoom')&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(el)}
+});
+lb.querySelector('.lbx').onclick=()=>lb.close();
+lb.querySelector('.lbp').onclick=()=>show(k-1);
+lb.querySelector('.lbn').onclick=()=>show(k+1);
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.tagName==='FIGURE')lb.close()});
+}
+</script>
+
+</body>
+</html>

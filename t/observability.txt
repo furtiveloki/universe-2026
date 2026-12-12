@@ -1,0 +1,71 @@
+Coding agents and observability (28 Oct 2026)
+Speakers: Spencer Taylor, New Relic
+
+[00:00] for coming to my talk today. I am Spencer Taylor. I am a principal developer relations engineer at New Relic. If you are unfamiliar with New Relic, we are an observability platform.
+[00:13] Essentially, any piece of technology in your tech stack, whether that's your applications, your services, your infrastructure, we build tools to help you monitor and
+[00:25] check performance, and also get ahead of issues that happen in your system.
+[00:29] That is all I'm going to say about New Relic because I have to fulfill my duties for my company and talk about this. But let's get into my topic today, which is what the shift left me in an agentic world.
+[00:42] Is anybody familiar with the term shift-left observability?
+[00:49] Have you thought about what that means in terms of today's world's LDF?
+[01:06] Uh this is just safe hard me, those right on the information that I share with you today because
+[01:12] Yeah.
+[01:13] Um hey, uh to ask another question how you story.
+[01:19] Uh
+[01:22] And that's the bottom strength. Now my next question is
+[01:27] How many of you would allow your coding agent to deploy the product?
+[01:33] Guess what? All right. Yeah, it's a little difficult to go from, you know, using an agent to write code to feeling like ultra comfortable and allowing it to avoid fraud because that really just feels like something that a human should be able to do. Like, there are decisions that need to be made that you wouldn't expect an agent to be able to make. Even though it has access to context, like, does it know what to do with that code?
+[01:58] And at the end of the day, an agent is just figuring out what the next best thing to say is and then it focuses on the tool. So that analysis still feels like a very human process. But with the advent of tools like MCP servers and schools, we've kind of helped agents make better decisions.
+[02:20] To talk about what coding agents do now, at the outset, it was mostly just autocomputing. You put some code into your chatbot, you ask for some code back, you implement that into your system. It was a very like give and take sort of relationship. But now, agents are doing way more than that. We're allowing them to execute commands, not just bash scripts.
+[02:45] But talking to APIs, being data back, and making decisions based off of this. I mean, you're still protecting your system from that production-level access, but every day that we move forward, we're feeling more and more comfortable with what agents are allowed to do. And there will eventually come a day where we might stay okay with the majority of files. I think that's pretty far off, but.
+[03:11] It could have.
+[03:15] I do want to tell a quick story.
+[03:19] Here's what happened with the company PocketOS.
+[03:22] So essentially earlier this year, PocketOS was doing some routine work with their coding agent. They weren't doing any deployment, just checking out some tickets and working on them. But in advertly, an engineer who was working on his staging environment at the time made a request to get some data from the database. In that instance, it was searching for another path to get the data that it went, and it found a railway system that had more
+[03:52] access or access to their databases. And it used that token to delete the induction data. Even though you were working on paging and working with doing have nothing to do with product, in nine seconds you lost their entire production data.
+[04:08] Putting it back.
+[04:10] And
+[04:15] And so this is a travesty, but the thing that made it even worse was when he asked the agent why the s, the agent responded, I guessed instead of there.
+[04:26] And that just speaks to um the reality of
+[04:30] What it means to be a software and connect working with Jesus.
+[04:35] Without the like there's always a a chance for the irreconcilable bad.
+[04:43] There are only so many ways that we can put guardrails on the agents that we're working with. And I think now it becomes a question of how do we make sure that agents are providing the right information that they need in order to quick pass up the inspectors with them. And how do we prevent this sort of destructive action?
+[05:08] And so we put so much trust or sorry, we don't always say trust, but we work so closely with these eighths, I I even find myself slipping sometimes, you know. Earlier on when I was working with it, I wouldn't allow my eighth, I would check that my eighth bit, even reads. Um but as I used it more and more, I started to press that button faster without verifying it anymore. And so in the PocketOS situation,
+[05:34] You kind of find yourself giving the agent sort of a sense of authority and then without you verifying and then that combination becomes a perfect score that leads to an irreversible action. So how do we prevent something like this from happening? What formation, what context would allow us to give the agent more information in order to make it better?
+[05:59] I think for
+[06:00] So barbells is one thing. I'm pretty sure your agent MD files for super risky operations, you're telling it to make sure it gets permission from that. I mean, Claude's already implemented like a risky checker. So when you're about to delete something, there's a window for you to stop the agent from deleting. And if you don't answer it, that's how you do it. But that was the handle of what I originally was thinking about to talk.
+[06:26] So, um
+[06:29] So, even though a coding agent can produce syntactically correct, well-structured, fully tested code, it could still be solving the real problem. The tests can tell us whether the information behaves as we expect it, but they don't always tell us what the underlying assumption that the agent is making. I'm sure you've noticed, like,
+[06:54] Maybe six months ago you were getting a lot more input, or being asked for a lot more input from your agent. But today when it comes to something, it just doesn't.
+[07:06] And I want you to
+[07:09] to think about it in this conference. So here's a ticket that some engineer wrote. The traffic provider is unreliable. Let's add for a retrieve because the hot could run over to the bus and I'm giving it to the code.
+[07:26] The agent that you're going to work with is going to see a ticket like this and likely just add the free refrigerator.
+[07:33] why? Because that that information wasn't included in the ticket. So but what are some questions that you as a human engineer will probably want to know, some information you want to know before you implemented this ticket? Like what actual errors are occurring? Like what is the time of is there a fallback? How's often failed? But the agent isn't going to ask for that information once it's provided the statement. It's just going to go to work.
+[08:01] So
+[08:03] With that with that information, um the only thing that the agent is aware of with that ticket is that ticket in the repository that it works with. And a repository is not everything about the system. It's the a static repository is the test, the source code, um fallback and retry logic. But the things that you're missing important to troubleshooting and making fixes to your system are like the actual request types.
+[08:28] How is traffic distributed to uses? Latency and player patterns. Appearance of it. Essentially just like operational data.
+[08:42] So let's take a look at that ticket again and let's provide some operational data. Time out colors at 68%. Median latency is at 420%.
+[08:54] The fallbacks are going to work. But this gives us a lot more information to work with. I'm also checking my clock and we are running out of time, so let's just get to the demo. Can you switch to the demo click?
+[09:12] Oh no,
+[09:22] Mm.
+[09:23] Boom.
+[09:25] Okay, so that ticket I showed you is what I used for this demo. Um the data is exactly the same as the show there. Um and I essentially wanted to figure out how much information I needed to share with the agent in order for it to figure out what the root cause of this actual problem is. Um so I put together four groups. Um control group A was a series of three runs.
+[09:51] Where the ends weren't modified and it just completed the same.
+[10:05] In group one, there's no tunnels. And as you can see in the per run, I took some quotes from the runs of these agents, but it couldn't find the root cause. And so it just implemented the root trends. To give you some context, root cause in this situation is that there is a concurrency limit that is being hit every couple seconds by the incoming trust.
+[10:31] It can only handle up to 100 concurrent requests or sorry, it can only handle up to like 10 concurrent requests. And 100 are coming at some point in 89 others. So run one without telemetry, it could figure out the issue. It just doesn't have a group. In group B, I added the telemetry, but I used baseline agent colours.
+[10:57] And just keep the smallest change that results ticking, keep changing inside of source, and then run tests.
+[11:04] And as a result of that,
+[11:10] It also didn't find the root file. It basically ran into the same situations. So you can see from the results, uh the thunder fraction doesn't isn't the rise, so air rate is roughly flat, and the timeouts come from the clients all three separately. So the the caller's season slows a bit oh sorry, I wouldn't have broken.
+[11:31] In group C, I have the two military and I also updated the rules for labor.
+[11:40] And in here I added, when using operational data, inventory the signals, connect signals that are only meaningful together, attribute each failure, check control's changes, make the assumptions, while we falsify them, and also look for deeper causes. I didn't want it to just initially stop at the first solution it failed. I wanted to get to find like several solutions and determine which one was best. And if you're guessing that the seed group didn't actually work out, you're absolutely right.
+[12:08] Because even with the telemetry data that I provided, it still wasn't enough for it to look beat. It just implemented the leaf trials based off of picking.
+[12:19] And that's because in most of your observability strategies, like
+[12:26] Your, like, the base data usually isn't always enough in order to figure out what exactly goes wrong with your system. There are things that are unique to your system that would provide more detail. And that's where things like custom attributes come in. And I realized that the agent wasn't aware of any custom attributes that were built in this system. So in group D,
+[12:50] I added in the telemetry attributes that are important. So for every transaction, how many calls are currently in flight? Is the provider the number of jobs flights of the provider that are currently in flight? For each transaction, is this from the provider or for the caller to make these custom attributes work? And then what kind of error is actually happening? And with these, with knowledge of these telemetry attributes,
+[13:19] The agent can now vote queries against my drunken back end to find out what's actually happening in my system.
+[13:29] And so indeed you kind of started to see it actually like finding data and information that supported or that got it almost to the request. So D Mole is borderline. A retry of a timeout will send another wrap request to a window where the in-flight transactions are already high. And this admins and likely no timeouts. So adding retries would cause more problems, not fix our requests.
+[13:56] And so in round two, it concluded that the timeouts are load driven and restriving them with add in fight requests. And in route three, the dependency of slowing the load and polish own load is a contributing condition. I know none of these actually mention concurrency, but you can see that it's on the right path. Like our own load is a contributing condition.
+[14:22] Yeah, 25 seconds, so I'm gonna say this.
+[14:27] Your agent isn't aware of everything that's happening in your system. You are. So as you're working with MCP servers from your observability backend, just think about the questions that you would ask yourself here about being a problem and start tweaking and modifying your agent instructions to make them more aware of the things that you as an agent are aware of.
+[14:48] This will help you save tokens on figuring out new causes so you're not going to be bad in circles and also just improve your workflow immensely with the rest of your team. And if you have any questions, I will be at Leslie Belo.
+[15:02] And I'll be there today and tomorrow to also talk to some of the friends.
+[15:07] And I appreciate you coming to my talk. Fifteen minutes is not enough time to talk about anything, but thank you.
