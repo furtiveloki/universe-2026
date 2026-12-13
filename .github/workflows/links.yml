@@ -26,12 +26,22 @@ jobs:
         with:
           persist-credentials: false
 
+      # This site is served from /universe-2026/, so a root-relative link such as "/" points at the
+      # user site (the furtiveloki.github.io repo), not at this repo. lychee resolves those under an
+      # empty placeholder root, and the remap sends them to the live site to be checked there.
+      - name: Make the placeholder root for root-relative links
+        run: mkdir -p "$RUNNER_TEMP/site-root"
+
       # Checks every link and image in the pages and the README: local files exist, external
       # URLs answer. Patterns that aren't real links are listed in .lycheeignore.
       # The token only raises GitHub's rate limit for github.com links; it's read-only here.
       - name: Check links
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
-          args: --no-progress --max-retries 3 './**/*.html' './**/*.md'
+          args: >-
+            --no-progress --max-retries 3
+            --root-dir '${{ runner.temp }}/site-root'
+            --remap '^file://${{ runner.temp }}/site-root/(.*)$ https://furtiveloki.github.io/$1'
+            './**/*.html' './**/*.md'
           fail: true
           token: ${{ secrets.GITHUB_TOKEN }}
