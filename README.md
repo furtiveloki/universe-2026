@@ -11,4 +11,4 @@ See [LICENSE.md](LICENSE.md) for licensing and third-party trademark notices.
 
 ## Checks
 
-GitHub Actions run on every push and pull request to `main`, and weekly: CodeQL scans the pages' scripts and the workflows, and lychee checks every link and image (`.lycheeignore` lists the patterns it skips). Dependabot keeps the pinned actions current.
+GitHub Actions run on every push and pull request to `main`, and weekly: CodeQL scans the pages' scripts and the workflows, and lychee checks every link and image. Dependabot keeps the pinned actions current.

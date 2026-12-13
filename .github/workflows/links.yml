@@ -33,7 +33,7 @@ jobs:
         run: mkdir -p "$RUNNER_TEMP/site-root"
 
       # Checks every link and image in the pages and the README: local files exist, external
-      # URLs answer. Patterns that aren't real links are listed in .lycheeignore.
+      # URLs answer.
       # The token only raises GitHub's rate limit for github.com links; it's read-only here.
       - name: Check links
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
