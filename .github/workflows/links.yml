@@ -1,0 +1,37 @@
+name: Links
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '17 6 * * 1'   # weekly: external pages move or vanish while the site stays the same
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # Checks every link and image in the pages and the README: local files exist, external
+      # URLs answer. Patterns that aren't real links are listed in .lycheeignore.
+      # The token only raises GitHub's rate limit for github.com links; it's read-only here.
+      - name: Check links
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: --no-progress --max-retries 3 './**/*.html' './**/*.md'
+          fail: true
+          token: ${{ secrets.GITHUB_TOKEN }}

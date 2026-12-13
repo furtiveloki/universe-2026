@@ -8,3 +8,7 @@ A personal write-up of GitHub Universe 2026 (28–29 October 2026, Fort Mason, S
 Live site: https://furtiveloki.github.io/universe-2026/
 
 See [LICENSE.md](LICENSE.md) for licensing and third-party trademark notices.
+
+## Checks
+
+GitHub Actions run on every push and pull request to `main`, and weekly: CodeQL scans the pages' scripts and the workflows, and lychee checks every link and image (`.lycheeignore` lists the patterns it skips). Dependabot keeps the pinned actions current.
